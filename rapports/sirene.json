@@ -1,6 +1,6 @@
 {
- "date": "2026-11-28",
- "verifiees": 30082,
+ "date": "2026-11-29",
+ "verifiees": 30083,
  "sansSiret": 427,
  "exclues": {
   "entreprise_fermee": 106,
@@ -12,7 +12,7 @@
   "commerce_ou_transformation": 433,
   "activite_principale_non_agricole": 236,
   "etablissement_public": 95,
-  "etablissement_ferme": 97,
+  "etablissement_ferme": 96,
   "maintenue_holding_ou_finance": 4,
   "maintenue_collectivite_ou_etat": 4
  },
@@ -1519,15 +1519,6 @@
    "decision": "a_verifier",
    "motif": "association",
    "naf": "01.11Z"
-  },
-  {
-   "id": 104720,
-   "nom": "GAEC DE LA CLAPADE",
-   "cp": "12100",
-   "ville": "Millau",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.45Z"
   },
   {
    "id": 113438,
@@ -6975,15 +6966,6 @@
    "naf": "68.20B"
   },
   {
-   "id": 105610,
-   "nom": "CLAVEL JEROME LUCIEN JOSEPH",
-   "cp": "48340",
-   "ville": "SAINT-GERMAIN-DU-TEIL",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.49Z"
-  },
-  {
    "id": 128994,
    "nom": "PLANTES DE LA BORIA",
    "cp": "48110",
@@ -7216,6 +7198,15 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "10.83Z"
+  },
+  {
+   "id": 106779,
+   "nom": "EARL CARETTE",
+   "cp": "49320",
+   "ville": "BRISSAC LOIRE AUBANCE",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.21Z"
   },
   {
    "id": 114539,
