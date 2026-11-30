@@ -1,18 +1,18 @@
 {
- "date": "2026-11-29",
- "verifiees": 30083,
- "sansSiret": 427,
+ "date": "2026-11-30",
+ "verifiees": 30081,
+ "sansSiret": 430,
  "exclues": {
   "entreprise_fermee": 106,
   "collectivite_ou_etat": 4,
   "holding_ou_finance": 2
  },
  "signalees": {
-  "association": 349,
+  "association": 348,
   "commerce_ou_transformation": 433,
-  "activite_principale_non_agricole": 236,
+  "activite_principale_non_agricole": 235,
   "etablissement_public": 95,
-  "etablissement_ferme": 96,
+  "etablissement_ferme": 92,
   "maintenue_holding_ou_finance": 4,
   "maintenue_collectivite_ou_etat": 4
  },
@@ -745,15 +745,6 @@
    "decision": "exclue",
    "motif": "entreprise_fermee",
    "naf": "01.28Z"
-  },
-  {
-   "id": 82017,
-   "nom": "GAEC LA CAPROVINE",
-   "cp": "07210",
-   "ville": "ROCHESSAUVE",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.45Z"
   },
   {
    "id": 99987,
@@ -1647,15 +1638,6 @@
    "naf": "94.99Z"
   },
   {
-   "id": 31209,
-   "nom": "DOMAINE DE LA FANETTE-BERGE ORLANE",
-   "cp": "13610",
-   "ville": "LE PUY-SAINTE-REPARADE",
-   "decision": "a_verifier",
-   "motif": "activite_principale_non_agricole",
-   "naf": "68.20B"
-  },
-  {
    "id": 31342,
    "nom": "EDITH CLAUDE BEZY",
    "cp": "13890",
@@ -1929,7 +1911,7 @@
    "id": 72011,
    "nom": "CARRE Timothée",
    "cp": "14170",
-   "ville": "Saint-Pierre-en-Auge",
+   "ville": "Bretteville sur Dives",
    "decision": "exclue",
    "motif": "entreprise_fermee",
    "naf": "01.13Z"
@@ -2315,8 +2297,8 @@
   {
    "id": 48453,
    "nom": "ASSOCIATION LE RELAIS",
-   "cp": "18110",
-   "ville": "FUSSY",
+   "cp": "18170",
+   "ville": "Marcais",
    "decision": "a_verifier",
    "motif": "association",
    "naf": "87.90B"
@@ -4410,15 +4392,6 @@
    "naf": "11.02B"
   },
   {
-   "id": 100408,
-   "nom": "ESAT OSARIS",
-   "cp": "30900",
-   "ville": "NÎMES",
-   "decision": "a_verifier",
-   "motif": "association",
-   "naf": "88.10B"
-  },
-  {
    "id": 100835,
    "nom": "ROUX EVA CECILE",
    "cp": "30210",
@@ -6014,8 +5987,8 @@
   {
    "id": 69539,
    "nom": "ENVOLEA - ETAL40",
-   "cp": "40110",
-   "ville": "Morcenx-la-Nouvelle",
+   "cp": "40140",
+   "ville": "MAGESCQ",
    "decision": "a_verifier",
    "motif": "activite_principale_non_agricole",
    "naf": "70.22Z"
@@ -6356,8 +6329,8 @@
   {
    "id": 46624,
    "nom": "AU FIL DE L'EAU, JARDIN DE COCAGNE",
-   "cp": "43200",
-   "ville": "Yssingeaux",
+   "cp": "43120",
+   "ville": "Monistrol sur Loire",
    "decision": "a_verifier",
    "motif": "association",
    "naf": "01.13Z"
@@ -7371,15 +7344,6 @@
    "naf": "47.81Z"
   },
   {
-   "id": 88251,
-   "nom": "ROSE LENY EIA",
-   "cp": "50850",
-   "ville": "GER",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.50Z"
-  },
-  {
    "id": 131636,
    "nom": "MASSET Aurélien",
    "cp": "50200",
@@ -7855,15 +7819,6 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "47.81Z"
-  },
-  {
-   "id": 104518,
-   "nom": "EARL WAR AR MAEZ",
-   "cp": "56420",
-   "ville": "PLUMELEC",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.41Z"
   },
   {
    "id": 107780,
@@ -8525,8 +8480,8 @@
   {
    "id": 104173,
    "nom": "Campus agro-environnemental 62 Exploitation de Saint-Omer",
-   "cp": "62217",
-   "ville": "Tilloy lès Mofflaines",
+   "cp": "62310",
+   "ville": "Radinghem",
    "decision": "a_verifier",
    "motif": "etablissement_public",
    "naf": "85.32Z"
@@ -10323,15 +10278,6 @@
    "naf": "85.32Z"
   },
   {
-   "id": 82769,
-   "nom": "PEGARD JARDINS PEGARD Xavier",
-   "cp": "78930",
-   "ville": "GUERVILLE",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "81.30Z"
-  },
-  {
    "id": 92864,
    "nom": "FERME ECOLE GRAINES D'AVENIR",
    "cp": "78114",
@@ -11856,7 +11802,7 @@
    "id": 138427,
    "nom": "ESAT VIVRE",
    "cp": "92290",
-   "ville": "châtenay malabry",
+   "ville": "Châtenay-Malabry",
    "decision": "a_verifier",
    "motif": "association",
    "naf": "88.99B"
