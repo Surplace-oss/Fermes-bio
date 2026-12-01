@@ -1,9 +1,9 @@
 {
- "date": "2026-11-30",
- "verifiees": 30081,
- "sansSiret": 430,
+ "date": "2026-12-01",
+ "verifiees": 30089,
+ "sansSiret": 427,
  "exclues": {
-  "entreprise_fermee": 106,
+  "entreprise_fermee": 103,
   "collectivite_ou_etat": 4,
   "holding_ou_finance": 2
  },
@@ -12,7 +12,7 @@
   "commerce_ou_transformation": 433,
   "activite_principale_non_agricole": 235,
   "etablissement_public": 95,
-  "etablissement_ferme": 92,
+  "etablissement_ferme": 91,
   "maintenue_holding_ou_finance": 4,
   "maintenue_collectivite_ou_etat": 4
  },
@@ -2880,15 +2880,6 @@
    "naf": "88.99B"
   },
   {
-   "id": 51828,
-   "nom": "CHARPENTIER GERARD",
-   "cp": "22480",
-   "ville": "Saint Nicolas du Pelem",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.41Z"
-  },
-  {
    "id": 56094,
    "nom": "ETABLISSEMENTS GUILLOU LE MAREC",
    "cp": "22500",
@@ -4932,15 +4923,6 @@
    "naf": "46.21Z"
   },
   {
-   "id": 61551,
-   "nom": "DUMAS ISABELLE",
-   "cp": "32300",
-   "ville": "MONTAUT",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.19Z"
-  },
-  {
    "id": 85708,
    "nom": "RENAUDIER SYLVAIN JEAN PAUL",
    "cp": "32140",
@@ -5353,15 +5335,6 @@
    "decision": "a_verifier",
    "motif": "activite_principale_non_agricole",
    "naf": "68.20B"
-  },
-  {
-   "id": 125834,
-   "nom": "ARAGON LUCIE",
-   "cp": "34230",
-   "ville": "Aumelas",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.28Z"
   },
   {
    "id": 129148,
@@ -6228,15 +6201,6 @@
    "naf": "01.21Z"
   },
   {
-   "id": 123234,
-   "nom": "LOUIS GOUBY - JARDINS DOCTEUR PERSIL ET MISTER AIL",
-   "cp": "42600",
-   "ville": "champdieu",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.13Z"
-  },
-  {
    "id": 140795,
    "nom": "FRUITNESS CLUB",
    "cp": "42520",
@@ -7099,15 +7063,6 @@
    "decision": "exclue",
    "motif": "entreprise_fermee",
    "naf": "68.20B"
-  },
-  {
-   "id": 53197,
-   "nom": "ABBAYE DE BELLEFONTAINE",
-   "cp": "49122",
-   "ville": "BEGROLLES",
-   "decision": "a_verifier",
-   "motif": "association",
-   "naf": "94.91Z"
   },
   {
    "id": 60451,
@@ -8431,6 +8386,15 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "56.21Z"
+  },
+  {
+   "id": 160224,
+   "nom": "REGIE DES QUARTIERS D'ARGENTAN",
+   "cp": "61200",
+   "ville": "ARGENTAN",
+   "decision": "a_verifier",
+   "motif": "association",
+   "naf": "81.30Z"
   },
   {
    "id": 7103,
