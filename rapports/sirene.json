@@ -1,18 +1,18 @@
 {
- "date": "2026-12-01",
- "verifiees": 30089,
- "sansSiret": 427,
+ "date": "2026-12-03",
+ "verifiees": 30102,
+ "sansSiret": 429,
  "exclues": {
-  "entreprise_fermee": 103,
+  "entreprise_fermee": 104,
   "collectivite_ou_etat": 4,
   "holding_ou_finance": 2
  },
  "signalees": {
   "association": 348,
-  "commerce_ou_transformation": 433,
+  "commerce_ou_transformation": 434,
   "activite_principale_non_agricole": 235,
   "etablissement_public": 95,
-  "etablissement_ferme": 91,
+  "etablissement_ferme": 89,
   "maintenue_holding_ou_finance": 4,
   "maintenue_collectivite_ou_etat": 4
  },
@@ -2878,6 +2878,15 @@
    "decision": "a_verifier",
    "motif": "association",
    "naf": "88.99B"
+  },
+  {
+   "id": 51828,
+   "nom": "CHARPENTIER GERARD",
+   "cp": "22480",
+   "ville": "Saint Nicolas du Pelem",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.41Z"
   },
   {
    "id": 56094,
@@ -7146,15 +7155,6 @@
    "naf": "11.05Z"
   },
   {
-   "id": 134123,
-   "nom": "GUILLAUME Alexandre",
-   "cp": "49700",
-   "ville": "LOURESSE ROCHEMENIER",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.21Z"
-  },
-  {
    "id": 142314,
    "nom": "LANGLOIS ET HUBERT BROCHARD",
    "cp": "49400",
@@ -8775,6 +8775,15 @@
    "naf": "47.75Z"
   },
   {
+   "id": 117478,
+   "nom": "BROUQUISSE MARION JUSTINE",
+   "cp": "64600",
+   "ville": "Anglet",
+   "decision": "a_verifier",
+   "motif": "commerce_ou_transformation",
+   "naf": "10.83Z"
+  },
+  {
    "id": 134809,
    "nom": "Le Verger de Joia",
    "cp": "64460",
@@ -8818,15 +8827,6 @@
    "decision": "a_verifier",
    "motif": "activite_principale_non_agricole",
    "naf": "68.31Z"
-  },
-  {
-   "id": 157266,
-   "nom": "HERY Clémence - UN BRIN SAUVAGE",
-   "cp": "64400",
-   "ville": "Eysus",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.28Z"
   },
   {
    "id": 157705,
