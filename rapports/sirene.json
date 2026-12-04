@@ -1,18 +1,18 @@
 {
- "date": "2026-12-03",
- "verifiees": 30102,
- "sansSiret": 429,
+ "date": "2026-12-04",
+ "verifiees": 30116,
+ "sansSiret": 430,
  "exclues": {
-  "entreprise_fermee": 104,
+  "entreprise_fermee": 105,
   "collectivite_ou_etat": 4,
   "holding_ou_finance": 2
  },
  "signalees": {
   "association": 348,
-  "commerce_ou_transformation": 434,
-  "activite_principale_non_agricole": 235,
+  "commerce_ou_transformation": 435,
+  "activite_principale_non_agricole": 234,
   "etablissement_public": 95,
-  "etablissement_ferme": 89,
+  "etablissement_ferme": 82,
   "maintenue_holding_ou_finance": 4,
   "maintenue_collectivite_ou_etat": 4
  },
@@ -756,15 +756,6 @@
    "naf": "46.34Z"
   },
   {
-   "id": 120725,
-   "nom": "GROUHEL CAROLE",
-   "cp": "07290",
-   "ville": "Satillieu",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.30Z"
-  },
-  {
    "id": 121055,
    "nom": "AUTISSIER Céline",
    "cp": "07270",
@@ -1332,15 +1323,6 @@
    "naf": "46.38A"
   },
   {
-   "id": 147462,
-   "nom": "LEVY LAURENT NICOLAS",
-   "cp": "11410",
-   "ville": "FAJAC-LA-RELENQUE",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.23Z"
-  },
-  {
    "id": 149834,
    "nom": "LA PERRIERE",
    "cp": "11370",
@@ -1778,17 +1760,8 @@
    "cp": "13013",
    "ville": "MARSEILLE 13",
    "decision": "a_verifier",
-   "motif": "activite_principale_non_agricole",
-   "naf": "68.20B"
-  },
-  {
-   "id": 145135,
-   "nom": "LOTS Marilyne - LA FORET D'OR",
-   "cp": "13660",
-   "ville": "Orgon",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.28Z"
+   "motif": "commerce_ou_transformation",
+   "naf": "56.10A"
   },
   {
    "id": 145668,
@@ -5382,15 +5355,6 @@
    "naf": "01.21Z"
   },
   {
-   "id": 138126,
-   "nom": "MARIE VIOLETTE MAUDE LUNE",
-   "cp": "34160",
-   "ville": "CASTRIES",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.28Z"
-  },
-  {
    "id": 141152,
    "nom": "REMY HYACINTHE",
    "cp": "34160",
@@ -6597,15 +6561,6 @@
    "naf": "70.21Z"
   },
   {
-   "id": 143108,
-   "nom": "MADEMOI'SEL",
-   "cp": "44350",
-   "ville": "GUERANDE",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "08.93Z"
-  },
-  {
    "id": 143872,
    "nom": "LES AMI.E.S DE LA FERME DES PETITS POUSSAIENT (AF2P)",
    "cp": "44630",
@@ -7801,15 +7756,6 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "56.10C"
-  },
-  {
-   "id": 145636,
-   "nom": "Eco Domaine d'Horsheim",
-   "cp": "56560",
-   "ville": "Guiscriff",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.47Z"
   },
   {
    "id": 147391,
@@ -9223,15 +9169,6 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "47.81Z"
-  },
-  {
-   "id": 50676,
-   "nom": "GAEC DOMAINE DE BERTSCHWILLER",
-   "cp": "68500",
-   "ville": "Berrwiller",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.50Z"
   },
   {
    "id": 51650,
@@ -11626,6 +11563,15 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "11.02B"
+  },
+  {
+   "id": 43393,
+   "nom": "PREVOT ETIENNE",
+   "cp": "89420",
+   "ville": "Sainte-Magnance",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.11Z"
   },
   {
    "id": 53006,
