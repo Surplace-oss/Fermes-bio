@@ -1,18 +1,18 @@
 {
- "date": "2026-12-04",
- "verifiees": 30116,
- "sansSiret": 430,
+ "date": "2026-12-05",
+ "verifiees": 30122,
+ "sansSiret": 427,
  "exclues": {
-  "entreprise_fermee": 105,
+  "entreprise_fermee": 104,
   "collectivite_ou_etat": 4,
   "holding_ou_finance": 2
  },
  "signalees": {
   "association": 348,
   "commerce_ou_transformation": 435,
-  "activite_principale_non_agricole": 234,
+  "activite_principale_non_agricole": 235,
   "etablissement_public": 95,
-  "etablissement_ferme": 82,
+  "etablissement_ferme": 79,
   "maintenue_holding_ou_finance": 4,
   "maintenue_collectivite_ou_etat": 4
  },
@@ -612,6 +612,15 @@
    "naf": "68.20B"
   },
   {
+   "id": 166153,
+   "nom": "MADAME ANAELLE LOROSCIO",
+   "cp": "06390",
+   "ville": "CONTES",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.30Z"
+  },
+  {
    "id": 2605,
    "nom": "LE TERREAU",
    "cp": "07350",
@@ -655,15 +664,6 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "56.10A"
-  },
-  {
-   "id": 14286,
-   "nom": "MILESI MICHEL LUCIEN",
-   "cp": "07410",
-   "ville": "PAILHARES",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.50Z"
   },
   {
    "id": 15102,
@@ -889,6 +889,15 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "46.49Z"
+  },
+  {
+   "id": 166974,
+   "nom": "L'HABITAT INDIGO COOPERATIVE",
+   "cp": "07410",
+   "ville": "PAILHARES",
+   "decision": "a_verifier",
+   "motif": "activite_principale_non_agricole",
+   "naf": "68.20A"
   },
   {
    "id": 13995,
@@ -2709,15 +2718,6 @@
    "naf": "46.34Z"
   },
   {
-   "id": 152580,
-   "nom": "Domaine Lamy-Caillat",
-   "cp": "21190",
-   "ville": "CHASSAGNE-MONTRACHET",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.21Z"
-  },
-  {
    "id": 154746,
    "nom": "VINCENT PAINDAVOINE",
    "cp": "21700",
@@ -2932,15 +2932,6 @@
    "decision": "a_verifier",
    "motif": "association",
    "naf": "94.99Z"
-  },
-  {
-   "id": 144829,
-   "nom": "CLAESSEN Suzanne",
-   "cp": "22110",
-   "ville": "Mellionnec",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "90.03A"
   },
   {
    "id": 4663,
@@ -10062,15 +10053,6 @@
    "naf": "01.29Z"
   },
   {
-   "id": 148446,
-   "nom": "THIERRY JULIEN GERARD VINCENT",
-   "cp": "76700",
-   "ville": "Gonfreville-l'Orcher",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.29Z"
-  },
-  {
    "id": 3301,
    "nom": "KERFRIDEN JEAN ALAIN",
    "cp": "77820",
@@ -11023,15 +11005,6 @@
    "decision": "a_verifier",
    "motif": "activite_principale_non_agricole",
    "naf": "70.21Z"
-  },
-  {
-   "id": 138928,
-   "nom": "PERCZAK Eléonore",
-   "cp": "84110",
-   "ville": "SEGURET",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.21Z"
   },
   {
    "id": 139130,
