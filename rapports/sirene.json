@@ -1,7 +1,7 @@
 {
- "date": "2026-12-05",
- "verifiees": 30122,
- "sansSiret": 427,
+ "date": "2026-12-06",
+ "verifiees": 30125,
+ "sansSiret": 426,
  "exclues": {
   "entreprise_fermee": 104,
   "collectivite_ou_etat": 4,
@@ -7272,6 +7272,15 @@
    "naf": "88.99B"
   },
   {
+   "id": 165021,
+   "nom": "cidrerie yvrande",
+   "cp": "50600",
+   "ville": "grandparigny",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.24Z"
+  },
+  {
    "id": 166610,
    "nom": "MICHALAK JASON AYMERIC DUNCAN",
    "cp": "50490",
@@ -10501,15 +10510,6 @@
    "decision": "a_verifier",
    "motif": "etablissement_ferme",
    "naf": "02.30Z"
-  },
-  {
-   "id": 146699,
-   "nom": "MONA BRODOWSKI - REINES DES PRES",
-   "cp": "81350",
-   "ville": "Saint Jean de Marcel",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.41Z"
   },
   {
    "id": 149270,
