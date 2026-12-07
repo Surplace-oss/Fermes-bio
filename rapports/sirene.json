@@ -1,7 +1,7 @@
 {
- "date": "2026-12-06",
- "verifiees": 30125,
- "sansSiret": 426,
+ "date": "2026-12-07",
+ "verifiees": 30129,
+ "sansSiret": 424,
  "exclues": {
   "entreprise_fermee": 104,
   "collectivite_ou_etat": 4,
@@ -12,7 +12,7 @@
   "commerce_ou_transformation": 435,
   "activite_principale_non_agricole": 235,
   "etablissement_public": 95,
-  "etablissement_ferme": 79,
+  "etablissement_ferme": 78,
   "maintenue_holding_ou_finance": 4,
   "maintenue_collectivite_ou_etat": 4
  },
@@ -8557,15 +8557,6 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "46.19B"
-  },
-  {
-   "id": 146581,
-   "nom": "LA PART DES ANGES BRODZKI Emma",
-   "cp": "63640",
-   "ville": "SAINT-PRIEST-DES-CHAMPS",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "90.01Z"
   },
   {
    "id": 149527,
