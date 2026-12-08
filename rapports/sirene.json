@@ -1,18 +1,18 @@
 {
- "date": "2026-12-07",
- "verifiees": 30129,
- "sansSiret": 424,
+ "date": "2026-12-08",
+ "verifiees": 30111,
+ "sansSiret": 421,
  "exclues": {
-  "entreprise_fermee": 104,
+  "entreprise_fermee": 101,
   "collectivite_ou_etat": 4,
   "holding_ou_finance": 2
  },
  "signalees": {
   "association": 348,
-  "commerce_ou_transformation": 435,
-  "activite_principale_non_agricole": 235,
+  "commerce_ou_transformation": 432,
+  "activite_principale_non_agricole": 234,
   "etablissement_public": 95,
-  "etablissement_ferme": 78,
+  "etablissement_ferme": 81,
   "maintenue_holding_ou_finance": 4,
   "maintenue_collectivite_ou_etat": 4
  },
@@ -315,6 +315,15 @@
    "naf": "47.81Z"
   },
   {
+   "id": 45477,
+   "nom": "PINET REGINE MARIE-HELENE RENEE",
+   "cp": "05140",
+   "ville": "LA BEAUME",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.11Z"
+  },
+  {
    "id": 48243,
    "nom": "ASSOCIATION LES JARDINS DU BUECH",
    "cp": "05300",
@@ -504,6 +513,15 @@
    "naf": "94.99Z"
   },
   {
+   "id": 137952,
+   "nom": "DESPREZ Marc-Olivier",
+   "cp": "06620",
+   "ville": "Greolières",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.29Z"
+  },
+  {
    "id": 140048,
    "nom": "GFA DU BELLUNY",
    "cp": "06580",
@@ -594,15 +612,6 @@
    "naf": "74.30Z"
   },
   {
-   "id": 162882,
-   "nom": "MONSIEUR CHARLIE GAYET",
-   "cp": "06430",
-   "ville": "TENDE",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "81.30Z"
-  },
-  {
    "id": 164051,
    "nom": "AUREA MUNDI",
    "cp": "06220",
@@ -675,33 +684,6 @@
    "naf": "68.20B"
   },
   {
-   "id": 30901,
-   "nom": "EARL DU ROULE",
-   "cp": "07410",
-   "ville": "COLOMBIER LE VIEUX",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.24Z"
-  },
-  {
-   "id": 37996,
-   "nom": "LES MARTINS SOUBEYRAND Fabien",
-   "cp": "07270",
-   "ville": "SAINT-BASILE",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.42Z"
-  },
-  {
-   "id": 41639,
-   "nom": "DES PLACES",
-   "cp": "07100",
-   "ville": "ROIFFIEUX",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.50Z"
-  },
-  {
    "id": 46669,
    "nom": "LA FERME AU CHATEAU SABOT Maxime / VIELFAURE Jean-Luc",
    "cp": "07110",
@@ -709,15 +691,6 @@
    "decision": "a_verifier",
    "motif": "activite_principale_non_agricole",
    "naf": "68.20B"
-  },
-  {
-   "id": 49240,
-   "nom": "DE LA CHATAIGNERAIE HEMAR Christophe",
-   "cp": "07270",
-   "ville": "SAINT BARTHÉLÉMY GROZON",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.24Z"
   },
   {
    "id": 55380,
@@ -972,15 +945,6 @@
    "naf": "47.81Z"
   },
   {
-   "id": 38439,
-   "nom": "DAREAUX François",
-   "cp": "09120",
-   "ville": "VARILHES",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.11Z"
-  },
-  {
    "id": 40076,
    "nom": "MAURY Jean-François",
    "cp": "09200",
@@ -1060,6 +1024,15 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "10.39B"
+  },
+  {
+   "id": 115573,
+   "nom": "DEROO VIVANT GREGOIRE MARIE",
+   "cp": "09200",
+   "ville": "SAINT-GIRONS",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.47Z"
   },
   {
    "id": 118925,
@@ -1177,6 +1150,15 @@
    "decision": "a_verifier",
    "motif": "association",
    "naf": "01.42Z"
+  },
+  {
+   "id": 163552,
+   "nom": "NOURY Julien",
+   "cp": "09230",
+   "ville": "Sainte Croix Volvestre",
+   "decision": "a_verifier",
+   "motif": "activite_principale_non_agricole",
+   "naf": "71.12B"
   },
   {
    "id": 12514,
@@ -1359,6 +1341,15 @@
    "naf": "56.10C"
   },
   {
+   "id": 158160,
+   "nom": "JOURDAN BRUNO ARMAND",
+   "cp": "11100",
+   "ville": "Narbonne",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.49Z"
+  },
+  {
    "id": 2799,
    "nom": "LA FERME DU MAS D'ANDRIEU LAYRAC Jean-Louis",
    "cp": "12260",
@@ -1438,15 +1429,6 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "56.30Z"
-  },
-  {
-   "id": 52395,
-   "nom": "LA FERME DE BOUTEILLOUS BORDES Serge et FERRAND Benjamin",
-   "cp": "12330",
-   "ville": "NAUVIALE",
-   "decision": "a_verifier",
-   "motif": "activite_principale_non_agricole",
-   "naf": "68.20B"
   },
   {
    "id": 54399,
@@ -1656,6 +1638,15 @@
    "naf": "47.19B"
   },
   {
+   "id": 47067,
+   "nom": "EARL MATTHIEU PUJOL",
+   "cp": "13330",
+   "ville": "PELISSANNE",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.13Z"
+  },
+  {
    "id": 47672,
    "nom": "GROUPEMENT FONCIER AGRICOLE LES ANTIQUES",
    "cp": "13210",
@@ -1798,6 +1789,24 @@
    "decision": "a_verifier",
    "motif": "activite_principale_non_agricole",
    "naf": "74.90B"
+  },
+  {
+   "id": 161471,
+   "nom": "LESAGE Thomas",
+   "cp": "13005",
+   "ville": "Marseille",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "70.22Z"
+  },
+  {
+   "id": 163463,
+   "nom": "LES JOUALS",
+   "cp": "13400",
+   "ville": "Aubagne",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "93.29Z"
   },
   {
    "id": 9087,
@@ -1989,6 +1998,15 @@
    "naf": "68.20B"
   },
   {
+   "id": 160895,
+   "nom": "CAMPEDEL NAIS",
+   "cp": "15290",
+   "ville": "LA SEGALASSIERE",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "74.10Z"
+  },
+  {
    "id": 7229,
    "nom": "BOIS Olivier",
    "cp": "16230",
@@ -2086,6 +2104,15 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "47.89Z"
+  },
+  {
+   "id": 1405,
+   "nom": "Leton Fanny",
+   "cp": "17180",
+   "ville": "PERIGNY",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.13Z"
   },
   {
    "id": 2751,
@@ -2959,15 +2986,6 @@
    "decision": "a_verifier",
    "motif": "activite_principale_non_agricole",
    "naf": "68.20B"
-  },
-  {
-   "id": 74375,
-   "nom": "KOSTROMINE PIERRE ALEXANDRE",
-   "cp": "23350",
-   "ville": "Nouziers",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.13Z"
   },
   {
    "id": 103067,
@@ -4104,15 +4122,6 @@
    "naf": "56.10C"
   },
   {
-   "id": 45459,
-   "nom": "SANTELLI Jean-Claude",
-   "cp": "20214",
-   "ville": "CALENZANA",
-   "decision": "a_verifier",
-   "motif": "commerce_ou_transformation",
-   "naf": "56.30Z"
-  },
-  {
    "id": 71268,
    "nom": "CAZALI GERARD - PRIMA VOLTA",
    "cp": "20620",
@@ -4221,15 +4230,6 @@
    "naf": "10.41A"
   },
   {
-   "id": 36747,
-   "nom": "L'ANGUS LACAN",
-   "cp": "30600",
-   "ville": "VAUVERT",
-   "decision": "a_verifier",
-   "motif": "activite_principale_non_agricole",
-   "naf": "68.20B"
-  },
-  {
    "id": 40740,
    "nom": "DOMAINE ST ROCH AGREIL Jean Joseph",
    "cp": "30128",
@@ -4282,15 +4282,6 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "47.25Z"
-  },
-  {
-   "id": 59071,
-   "nom": "DECOSTERD ALICE",
-   "cp": "30340",
-   "ville": "LES PLANS",
-   "decision": "a_verifier",
-   "motif": "commerce_ou_transformation",
-   "naf": "47.81Z"
   },
   {
    "id": 59510,
@@ -6876,15 +6867,6 @@
    "naf": "10.84Z"
   },
   {
-   "id": 146214,
-   "nom": "COMTE MARIE-CAMILLE",
-   "cp": "48400",
-   "ville": "Vebron",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.28Z"
-  },
-  {
    "id": 147705,
    "nom": "ETAB PUPLIC LOCAL ENSEIGNEMENT FORMATION PROFESSIONNELLE AGRICOLE DE LA LOZERE",
    "cp": "48200",
@@ -8622,15 +8604,6 @@
    "naf": "68.20B"
   },
   {
-   "id": 48675,
-   "nom": "LACO RAMUNTXO",
-   "cp": "64640",
-   "ville": "Hélette",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.13Z"
-  },
-  {
    "id": 52559,
    "nom": "POUBLAN TURAN Brigitte et Clovis",
    "cp": "64300",
@@ -8701,15 +8674,6 @@
    "decision": "exclue",
    "motif": "entreprise_fermee",
    "naf": "01.13Z"
-  },
-  {
-   "id": 98198,
-   "nom": "Genua ingrid",
-   "cp": "64780",
-   "ville": "Irissarry",
-   "decision": "a_verifier",
-   "motif": "commerce_ou_transformation",
-   "naf": "47.75Z"
   },
   {
    "id": 117478,
@@ -9055,7 +9019,7 @@
   },
   {
    "id": 165835,
-   "nom": "PERMATERRA",
+   "nom": "ASSOCIATION PERMATERRA",
    "cp": "66400",
    "ville": "CERET",
    "decision": "a_verifier",
@@ -11799,5 +11763,5 @@
    "naf": "68.20B"
   }
  ],
- "restantAInterroger": 0
+ "restantAInterroger": 21408
 }
