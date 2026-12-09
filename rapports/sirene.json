@@ -1,18 +1,18 @@
 {
- "date": "2026-12-08",
- "verifiees": 30111,
- "sansSiret": 421,
+ "date": "2026-12-09",
+ "verifiees": 30165,
+ "sansSiret": 425,
  "exclues": {
-  "entreprise_fermee": 101,
+  "entreprise_fermee": 141,
   "collectivite_ou_etat": 4,
   "holding_ou_finance": 2
  },
  "signalees": {
-  "association": 348,
-  "commerce_ou_transformation": 432,
+  "association": 347,
+  "commerce_ou_transformation": 433,
   "activite_principale_non_agricole": 234,
   "etablissement_public": 95,
-  "etablissement_ferme": 81,
+  "etablissement_ferme": 113,
   "maintenue_holding_ou_finance": 4,
   "maintenue_collectivite_ou_etat": 4
  },
@@ -792,15 +792,6 @@
    "naf": "56.10A"
   },
   {
-   "id": 139115,
-   "nom": "LES TONTONS CUEILLEURS",
-   "cp": "07600",
-   "ville": "SAINT-ANDEOL-DE-VALS",
-   "decision": "a_verifier",
-   "motif": "association",
-   "naf": "94.99Z"
-  },
-  {
    "id": 141985,
    "nom": "L'ECOLE BUISSONNIERE",
    "cp": "07140",
@@ -857,8 +848,8 @@
   {
    "id": 164313,
    "nom": "ELDIN FLORENT LOU LEO",
-   "cp": "07240",
-   "ville": "SILHAC",
+   "cp": "07270",
+   "ville": "Nozières",
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "46.49Z"
@@ -1240,15 +1231,6 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "47.25Z"
-  },
-  {
-   "id": 71321,
-   "nom": "CAMILLE PARISEL",
-   "cp": "11130",
-   "ville": "Sigean",
-   "decision": "a_verifier",
-   "motif": "commerce_ou_transformation",
-   "naf": "10.39B"
   },
   {
    "id": 95132,
@@ -2916,6 +2898,15 @@
    "naf": "68.20B"
   },
   {
+   "id": 71586,
+   "nom": "Au Potager gourmand",
+   "cp": "22800",
+   "ville": "Cohiniac",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.13Z"
+  },
+  {
    "id": 97734,
    "nom": "CLOZEL NATHALIE",
    "cp": "22420",
@@ -2961,6 +2952,15 @@
    "naf": "94.99Z"
   },
   {
+   "id": 163119,
+   "nom": "BLUMEN SARL MULLER Antoine et GENTY Justine",
+   "cp": "22410",
+   "ville": "Plourhan",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.30Z"
+  },
+  {
    "id": 4663,
    "nom": "FERME DE SAINTARY",
    "cp": "23140",
@@ -2988,6 +2988,15 @@
    "naf": "68.20B"
   },
   {
+   "id": 101034,
+   "nom": "LE COURTIL DU HERISSON",
+   "cp": "23450",
+   "ville": "FRESSELINES",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.13Z"
+  },
+  {
    "id": 103067,
    "nom": "L'HERBERIE DES PEYRUDES VIAENE Christel",
    "cp": "23190",
@@ -3013,6 +3022,15 @@
    "decision": "a_verifier",
    "motif": "etablissement_public",
    "naf": "85.32Z"
+  },
+  {
+   "id": 133725,
+   "nom": "GAEC LES JARDINS DE G.A.I.A.",
+   "cp": "23270",
+   "ville": "clugnat",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.13Z"
   },
   {
    "id": 138506,
@@ -3085,6 +3103,15 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "47.52A"
+  },
+  {
+   "id": 36366,
+   "nom": "QUERIAUD AGATHE",
+   "cp": "24220",
+   "ville": "MARNAC",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.11Z"
   },
   {
    "id": 40256,
@@ -3168,6 +3195,15 @@
    "naf": "01.21Z"
   },
   {
+   "id": 50203,
+   "nom": "DUMON JOHAN HENRI JOZEF",
+   "cp": "24470",
+   "ville": "ST PARDOUX LA RIVIERE",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.13Z"
+  },
+  {
    "id": 56609,
    "nom": "LES VERGERS DU CHELY",
    "cp": "24150",
@@ -3175,6 +3211,15 @@
    "decision": "a_verifier",
    "motif": "activite_principale_non_agricole",
    "naf": "68.20B"
+  },
+  {
+   "id": 60082,
+   "nom": "EARL FERME DE LA BESSEDE",
+   "cp": "24700",
+   "ville": "MONTPON MENESTEROL",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.13Z"
   },
   {
    "id": 71525,
@@ -3276,6 +3321,15 @@
    "naf": "68.20A"
   },
   {
+   "id": 134962,
+   "nom": "SCEA REMUS",
+   "cp": "24200",
+   "ville": "SARLAT-LA-CANEDA",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.21Z"
+  },
+  {
    "id": 137013,
    "nom": "JOUIN MARINE",
    "cp": "24580",
@@ -3301,6 +3355,24 @@
    "decision": "a_verifier",
    "motif": "association",
    "naf": "94.99Z"
+  },
+  {
+   "id": 138840,
+   "nom": "PIERRY Clara",
+   "cp": "24800",
+   "ville": "CHALAIS",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.50Z"
+  },
+  {
+   "id": 140055,
+   "nom": "EYRAUD FRANCOIS",
+   "cp": "24310",
+   "ville": "BRANTOME EN PERIGORD",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.28Z"
   },
   {
    "id": 140338,
@@ -3429,6 +3501,24 @@
    "naf": "85.32Z"
   },
   {
+   "id": 5613,
+   "nom": "FAUCON GEOFFREY",
+   "cp": "26230",
+   "ville": "Chamaret",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.11Z"
+  },
+  {
+   "id": 8183,
+   "nom": "CHARVIN Jérémie",
+   "cp": "26750",
+   "ville": "MONTMIRAL",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.23Z"
+  },
+  {
    "id": 9672,
    "nom": "PARENTHESE GRAINE DE COCAGNE",
    "cp": "26320",
@@ -3492,12 +3582,21 @@
    "naf": "01.11Z"
   },
   {
+   "id": 36699,
+   "nom": "BELLE Cédrik",
+   "cp": "26570",
+   "ville": "MONTBRUN-LES-BAINS",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.50Z"
+  },
+  {
    "id": 39224,
    "nom": "POTINOIX",
    "cp": "26310",
    "ville": "Montlaur en Diois",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
    "naf": "01.11Z"
   },
   {
@@ -3535,6 +3634,15 @@
    "decision": "a_verifier",
    "motif": "association",
    "naf": "94.99Z"
+  },
+  {
+   "id": 57074,
+   "nom": "EARL LES CHEMINS DE TERRE",
+   "cp": "26120",
+   "ville": "Chabeuil",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.11Z"
   },
   {
    "id": 57713,
@@ -3582,6 +3690,15 @@
    "naf": "10.82Z"
   },
   {
+   "id": 74429,
+   "nom": "ANNE LAURE VAUTRIN",
+   "cp": "26770",
+   "ville": "Aleyrac",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.45Z"
+  },
+  {
    "id": 81620,
    "nom": "LES CUEILLEURS",
    "cp": "26400",
@@ -3618,6 +3735,33 @@
    "naf": "10.39B"
   },
   {
+   "id": 118107,
+   "nom": "EMMANUELLE VALERO",
+   "cp": "26740",
+   "ville": "MARSANNE",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "68.20A"
+  },
+  {
+   "id": 134988,
+   "nom": "Domaine la Ravère",
+   "cp": "26240",
+   "ville": "Saint Uze",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.21Z"
+  },
+  {
+   "id": 138903,
+   "nom": "PICAUD Camille - LA BICOQUE",
+   "cp": "26190",
+   "ville": "ECHEVIS",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.50Z"
+  },
+  {
    "id": 144226,
    "nom": "Simon Pierre",
    "cp": "26170",
@@ -3625,6 +3769,15 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "47.89Z"
+  },
+  {
+   "id": 146039,
+   "nom": "MONSIEUR K VIN DEPERROIS",
+   "cp": "26160",
+   "ville": "SAINT-GERVAIS-SUR-ROUBION",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.13Z"
   },
   {
    "id": 146424,
@@ -3708,6 +3861,24 @@
    "naf": "68.20B"
   },
   {
+   "id": 44131,
+   "nom": "BERTHELOT Frédéric",
+   "cp": "27270",
+   "ville": "FERRIERES-SAINT-HILAIRE",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "74.20Z"
+  },
+  {
+   "id": 48595,
+   "nom": "D'OTHON",
+   "cp": "27170",
+   "ville": "Le Tilleul Othon",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.43Z"
+  },
+  {
    "id": 56629,
    "nom": "LYCEE AGRICOLE GILBERT MARTIN EXPLOITATION D'APPLICATION",
    "cp": "27110",
@@ -3769,6 +3940,15 @@
    "decision": "a_verifier",
    "motif": "etablissement_public",
    "naf": "85.32Z"
+  },
+  {
+   "id": 11064,
+   "nom": "DU KERNIC",
+   "cp": "29430",
+   "ville": "PLOUNEVEZ-LOCHRIST",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.13Z"
   },
   {
    "id": 13588,
@@ -3924,6 +4104,15 @@
    "naf": "68.20B"
   },
   {
+   "id": 58405,
+   "nom": "BOUCHER GILBERT",
+   "cp": "29450",
+   "ville": "Sizun",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.42Z"
+  },
+  {
    "id": 60615,
    "nom": "BIOCEAN SAS",
    "cp": "29680",
@@ -3973,8 +4162,8 @@
    "nom": "La Semeuse de Couleurs",
    "cp": "29880",
    "ville": "Plouguerneau",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
    "naf": "01.29Z"
   },
   {
@@ -4009,18 +4198,27 @@
    "nom": "Les p'tits fruits bio",
    "cp": "29160",
    "ville": "Lanvéoc",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "96.09Z"
+  },
+  {
+   "id": 164646,
+   "nom": "KOZLOFF Martin - LES KIWIS DU DOURON",
+   "cp": "29650",
+   "ville": "PLOUEGAT MOYSAN",
    "decision": "exclue",
    "motif": "entreprise_fermee",
-   "naf": "01.25Z"
+   "naf": "01.24Z"
   },
   {
    "id": 165527,
    "nom": "GENEVIER Sara",
    "cp": "29450",
    "ville": "Commana",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "93.29Z"
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.30Z"
   },
   {
    "id": 33920,
@@ -4068,6 +4266,15 @@
    "naf": "94.99Z"
   },
   {
+   "id": 50249,
+   "nom": "MONDOLONI MARYSE SERAPHINE",
+   "cp": "20110",
+   "ville": "PROPRIANO",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.42Z"
+  },
+  {
    "id": 74916,
    "nom": "BENEDETTI Jean-Jacques",
    "cp": "20171",
@@ -4111,6 +4318,15 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "47.89Z"
+  },
+  {
+   "id": 17840,
+   "nom": "BERNARDINI Jean-François",
+   "cp": "20230",
+   "ville": "TAGLIO-ISOLACCIO",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.26Z"
   },
   {
    "id": 18927,
@@ -4381,6 +4597,15 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "11.02B"
+  },
+  {
+   "id": 126059,
+   "nom": "GAVACH OLIVIER GHISLAIN ROBERT",
+   "cp": "30900",
+   "ville": "NIMES",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.13Z"
   },
   {
    "id": 139986,
@@ -4734,6 +4959,15 @@
    "naf": "47.25Z"
   },
   {
+   "id": 146841,
+   "nom": "LES JARDINS DE L'OASIS - MAHEO Germain",
+   "cp": "31370",
+   "ville": "Rieumes",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.13Z"
+  },
+  {
    "id": 147850,
    "nom": "HYPHEA",
    "cp": "31000",
@@ -4759,6 +4993,15 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "10.39B"
+  },
+  {
+   "id": 158815,
+   "nom": "BRINGARD MARJORIE",
+   "cp": "31140",
+   "ville": "SAINT-LOUP-CAMMAS",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.13Z"
   },
   {
    "id": 162465,
@@ -4887,6 +5130,15 @@
    "naf": "46.21Z"
   },
   {
+   "id": 61882,
+   "nom": "JOSIANE COUTANT",
+   "cp": "32230",
+   "ville": "TRONCENS",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.50Z"
+  },
+  {
    "id": 85708,
    "nom": "RENAUDIER SYLVAIN JEAN PAUL",
    "cp": "32140",
@@ -4930,15 +5182,6 @@
    "decision": "a_verifier",
    "motif": "maintenue_collectivite_ou_etat",
    "naf": "84.11Z"
-  },
-  {
-   "id": 15933,
-   "nom": "FAYARD Alexis",
-   "cp": "33350",
-   "ville": "Mouliets-et-Villemartin",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.25Z"
   },
   {
    "id": 19056,
@@ -5157,6 +5400,15 @@
    "naf": "47.25Z"
   },
   {
+   "id": 157325,
+   "nom": "Les Champis de l'Antre Deux Mers",
+   "cp": "33760",
+   "ville": "Lugasson",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.13Z"
+  },
+  {
    "id": 163406,
    "nom": "Grenier Emilian",
    "cp": "33760",
@@ -5184,6 +5436,15 @@
    "naf": "87.10B"
   },
   {
+   "id": 2437,
+   "nom": "SCEA LES FRENES",
+   "cp": "34120",
+   "ville": "PEZENAS",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.29Z"
+  },
+  {
    "id": 5393,
    "nom": "FIGUA TERRA",
    "cp": "34120",
@@ -5191,6 +5452,15 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "47.89Z"
+  },
+  {
+   "id": 13091,
+   "nom": "LE CHAMP DES CIGALES",
+   "cp": "34530",
+   "ville": "MONTAGNAC",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.50Z"
   },
   {
    "id": 16943,
@@ -5227,6 +5497,15 @@
    "decision": "a_verifier",
    "motif": "activite_principale_non_agricole",
    "naf": "70.22Z"
+  },
+  {
+   "id": 47717,
+   "nom": "METAIS CHANTAL MARIE NICOLE",
+   "cp": "34380",
+   "ville": "CAUSSE-DE-LA-SELLE",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.50Z"
   },
   {
    "id": 48500,
@@ -5346,6 +5625,15 @@
    "naf": "47.91A"
   },
   {
+   "id": 147842,
+   "nom": "PAUL EMILE COSTA",
+   "cp": "34820",
+   "ville": "GUZARGUES",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.21Z"
+  },
+  {
    "id": 166025,
    "nom": "CELINE BARBIER",
    "cp": "34800",
@@ -5382,13 +5670,31 @@
    "naf": "68.20B"
   },
   {
+   "id": 20676,
+   "nom": "EARL BOUVIER",
+   "cp": "35550",
+   "ville": "Saint-Ganton",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.42Z"
+  },
+  {
+   "id": 31481,
+   "nom": "C WEED AQUACULTURE",
+   "cp": "35350",
+   "ville": "SAINT MELOIR DES ONDES",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "03.21Z"
+  },
+  {
    "id": 33705,
    "nom": "CHATRIOT CAROLINE",
    "cp": "35660",
    "ville": "Rénac",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.28Z"
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "14.39Z"
   },
   {
    "id": 38158,
@@ -5472,6 +5778,15 @@
    "naf": "88.10C"
   },
   {
+   "id": 113290,
+   "nom": "LA COUVRIE HARDY Stephane",
+   "cp": "35120",
+   "ville": "LABOUSSAC",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.42Z"
+  },
+  {
    "id": 116255,
    "nom": "COLLECTIF 35 VOLTS",
    "cp": "35000",
@@ -5551,6 +5866,15 @@
    "decision": "a_verifier",
    "motif": "association",
    "naf": "94.99Z"
+  },
+  {
+   "id": 1477,
+   "nom": "PELLETIER Pierre",
+   "cp": "37340",
+   "ville": "HOMMES",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.13Z"
   },
   {
    "id": 2964,
@@ -5688,6 +6012,15 @@
    "naf": "47.21Z"
   },
   {
+   "id": 83159,
+   "nom": "MONTEYMOND Nature LEMATTRE Emilie",
+   "cp": "38190",
+   "ville": "SAINT-MURY-MONTEYMOND",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "85.59A"
+  },
+  {
    "id": 95853,
    "nom": "PARADE Nicolas",
    "cp": "38680",
@@ -5731,6 +6064,15 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "47.81Z"
+  },
+  {
+   "id": 118704,
+   "nom": "BELTRANDO CLAIRE ANNE",
+   "cp": "38380",
+   "ville": "Miribel les Echelles",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.28Z"
   },
   {
    "id": 132417,
@@ -5868,6 +6210,15 @@
    "naf": "10.71C"
   },
   {
+   "id": 157189,
+   "nom": "EGRET Garance",
+   "cp": "39300",
+   "ville": "Crotenay",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.13Z"
+  },
+  {
    "id": 164545,
    "nom": "BRAND Isabelle - L'Osier du Castor",
    "cp": "39320",
@@ -5938,6 +6289,15 @@
    "decision": "a_verifier",
    "motif": "association",
    "naf": "94.99Z"
+  },
+  {
+   "id": 122152,
+   "nom": "LECONTE YANN DOMINIQUE",
+   "cp": "40110",
+   "ville": "ARENGOSSE",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.13Z"
   },
   {
    "id": 138853,
@@ -6552,6 +6912,15 @@
    "naf": "01.50Z"
   },
   {
+   "id": 149559,
+   "nom": "BICHLER ARNAUD",
+   "cp": "44300",
+   "ville": "Nantes",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.21Z"
+  },
+  {
    "id": 152042,
    "nom": "LA GREE",
    "cp": "44660",
@@ -6804,6 +7173,24 @@
    "naf": "71.12B"
   },
   {
+   "id": 136588,
+   "nom": "RICHAUD Eva",
+   "cp": "47260",
+   "ville": "FONGRAVE",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.13Z"
+  },
+  {
+   "id": 3289,
+   "nom": "LA FERME DU MOUTON NOIR",
+   "cp": "48110",
+   "ville": "LE POMPIDOU",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.25Z"
+  },
+  {
    "id": 11976,
    "nom": "GIE PLANTE INFUSE",
    "cp": "48110",
@@ -6811,6 +7198,15 @@
    "decision": "a_verifier",
    "motif": "activite_principale_non_agricole",
    "naf": "82.92Z"
+  },
+  {
+   "id": 15388,
+   "nom": "SAVAJOLS LAURENT GERARD",
+   "cp": "48000",
+   "ville": "BALSIEGES",
+   "decision": "a_verifier",
+   "motif": "commerce_ou_transformation",
+   "naf": "56.10C"
   },
   {
    "id": 32970,
@@ -6847,6 +7243,15 @@
    "decision": "a_verifier",
    "motif": "activite_principale_non_agricole",
    "naf": "68.20B"
+  },
+  {
+   "id": 91408,
+   "nom": "LE BRIN D'HERBE CÉVENOL DUROVRAY Laurence",
+   "cp": "48330",
+   "ville": "Saint Etienne Vallée Francaise",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.28Z"
   },
   {
    "id": 128994,
@@ -7083,6 +7488,15 @@
    "naf": "11.05Z"
   },
   {
+   "id": 123017,
+   "nom": "ANDRE Nicolas",
+   "cp": "49290",
+   "ville": "Chalonnes-sur-Loire",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.21Z"
+  },
+  {
    "id": 142314,
    "nom": "LANGLOIS ET HUBERT BROCHARD",
    "cp": "49400",
@@ -7099,6 +7513,15 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "47.99A"
+  },
+  {
+   "id": 160227,
+   "nom": "DELANOUE Thierry - LE CHAMP DES POSSIBLES",
+   "cp": "49000",
+   "ville": "ANGERS",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.13Z"
   },
   {
    "id": 162218,
@@ -7326,6 +7749,15 @@
    "naf": "46.34Z"
   },
   {
+   "id": 110624,
+   "nom": "SAS CHAMPAGNE DE VILLEPIN",
+   "cp": "51480",
+   "ville": "BOURSAULT",
+   "decision": "a_verifier",
+   "motif": "commerce_ou_transformation",
+   "naf": "11.02B"
+  },
+  {
    "id": 116147,
    "nom": "CHAMPAGNE BOLLINGER VUILLE Gael",
    "cp": "51160",
@@ -7380,6 +7812,15 @@
    "naf": "94.99Z"
   },
   {
+   "id": 4028,
+   "nom": "GUYON MARIE PIERRE",
+   "cp": "53100",
+   "ville": "Saint-Baudelle",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.11Z"
+  },
+  {
    "id": 13208,
    "nom": "LANGLOIS Thérèse",
    "cp": "53170",
@@ -7425,6 +7866,24 @@
    "naf": "68.20B"
   },
   {
+   "id": 130159,
+   "nom": "Nicolas DEPRAETERE",
+   "cp": "53370",
+   "ville": "SAINT-PIERRE-DES-NIDS",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.13Z"
+  },
+  {
+   "id": 156698,
+   "nom": "LABARDE Eugénie - MURMURE DE PLANTES",
+   "cp": "53340",
+   "ville": "Préaux",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.28Z"
+  },
+  {
    "id": 158582,
    "nom": "GAEC LE ROYER",
    "cp": "53110",
@@ -7432,6 +7891,15 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "11.03Z"
+  },
+  {
+   "id": 161798,
+   "nom": "TIREHOTE Isobel - LA TIGE LOCALE TIREHOTE Alexandre",
+   "cp": "53100",
+   "ville": "CHATILLON-SUR-COLMONT",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.19Z"
   },
   {
    "id": 37958,
@@ -7522,6 +7990,15 @@
    "decision": "a_verifier",
    "motif": "activite_principale_non_agricole",
    "naf": "68.20B"
+  },
+  {
+   "id": 2762,
+   "nom": "LE GLATIN THOMAS",
+   "cp": "56160",
+   "ville": "PLOERDUT",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.49Z"
   },
   {
    "id": 7343,
@@ -7794,6 +8271,15 @@
    "naf": "47.81Z"
   },
   {
+   "id": 52254,
+   "nom": "BOURGUIGNON CHRISTOPHE JEAN",
+   "cp": "57590",
+   "ville": "TINCRY",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.50Z"
+  },
+  {
    "id": 57696,
    "nom": "Espace Test Agricole ENVOLS (Eurométropole de Metz et Cap Entreprendre)",
    "cp": "57000",
@@ -7810,6 +8296,15 @@
    "decision": "a_verifier",
    "motif": "association",
    "naf": "88.10C"
+  },
+  {
+   "id": 119108,
+   "nom": "LE JARDIN D'AMANDA ET NICOLAS",
+   "cp": "57580",
+   "ville": "BAUDRECOURT",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.13Z"
   },
   {
    "id": 129742,
@@ -7909,6 +8404,15 @@
    "decision": "a_verifier",
    "motif": "association",
    "naf": "88.99B"
+  },
+  {
+   "id": 34564,
+   "nom": "PAVOT MANUEL",
+   "cp": "59218",
+   "ville": "VENDEGIES-AU-BOIS",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "02.40Z"
   },
   {
    "id": 37199,
@@ -8217,6 +8721,15 @@
    "naf": "11.03Z"
   },
   {
+   "id": 51780,
+   "nom": "CHARTIER CHRISTIAN",
+   "cp": "61360",
+   "ville": "PERVENCHERES",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.24Z"
+  },
+  {
    "id": 60100,
    "nom": "AIFR BOCAGE",
    "cp": "61600",
@@ -8424,6 +8937,15 @@
    "naf": "46.22Z"
   },
   {
+   "id": 35534,
+   "nom": "LE JARDIN DE SAINT BIO'Z ALKHATIB Kateb",
+   "cp": "63170",
+   "ville": "Perignat lès Sarlieve",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.13Z"
+  },
+  {
    "id": 38274,
    "nom": "VALET Benoit",
    "cp": "63890",
@@ -8449,6 +8971,15 @@
    "decision": "a_verifier",
    "motif": "etablissement_public",
    "naf": "85.32Z"
+  },
+  {
+   "id": 49151,
+   "nom": "HUSSER Célia",
+   "cp": "63470",
+   "ville": "Puy Saint Gulmier",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.25Z"
   },
   {
    "id": 50055,
@@ -8532,6 +9063,15 @@
    "naf": "10.89Z"
   },
   {
+   "id": 138645,
+   "nom": "LEGUILLON FLORAINE",
+   "cp": "63410",
+   "ville": "Charbonnières les Vieilles",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.13Z"
+  },
+  {
    "id": 142237,
    "nom": "Emmanuel Costa",
    "cp": "63810",
@@ -8545,8 +9085,8 @@
    "nom": "Api Paulo",
    "cp": "63890",
    "ville": "SAINT AMANT ROCHE SAVINE",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
    "naf": "81.21Z"
   },
   {
@@ -8554,8 +9094,8 @@
    "nom": "Les abeilles de Volvic",
    "cp": "63530",
    "ville": "Volvic",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
    "naf": "01.49Z"
   },
   {
@@ -8838,6 +9378,15 @@
    "naf": "87.30B"
   },
   {
+   "id": 10175,
+   "nom": "ANSAULT Sylvain",
+   "cp": "66320",
+   "ville": "Marquixanes",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.24Z"
+  },
+  {
    "id": 33299,
    "nom": "FONTA FRAIS FONTANELL Frédéric",
    "cp": "66170",
@@ -8991,6 +9540,15 @@
    "naf": "01.13Z"
   },
   {
+   "id": 138190,
+   "nom": "Maraichage Arboriculture",
+   "cp": "66550",
+   "ville": "CORNEILLA LA RIVIERE",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.13Z"
+  },
+  {
    "id": 139878,
    "nom": "DOS SANTOS VITOR - LA TERRE",
    "cp": "66200",
@@ -9021,7 +9579,7 @@
    "id": 165835,
    "nom": "ASSOCIATION PERMATERRA",
    "cp": "66400",
-   "ville": "CERET",
+   "ville": "Céret",
    "decision": "a_verifier",
    "motif": "association",
    "naf": "94.99Z"
@@ -9052,6 +9610,15 @@
    "decision": "a_verifier",
    "motif": "activite_principale_non_agricole",
    "naf": "68.20B"
+  },
+  {
+   "id": 46395,
+   "nom": "STOEHR Emile/Angèle",
+   "cp": "67250",
+   "ville": "HOFFEN",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.50Z"
   },
   {
    "id": 49820,
@@ -9088,6 +9655,15 @@
    "decision": "a_verifier",
    "motif": "association",
    "naf": "88.10C"
+  },
+  {
+   "id": 151373,
+   "nom": "NEVEUX Eugène",
+   "cp": "67140",
+   "ville": "ANDLAU",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.21Z"
   },
   {
    "id": 10882,
@@ -9241,6 +9817,15 @@
    "decision": "a_verifier",
    "motif": "activite_principale_non_agricole",
    "naf": "68.20B"
+  },
+  {
+   "id": 8845,
+   "nom": "BRANCHE Sébastien",
+   "cp": "69870",
+   "ville": "SAINT JUST D'AVRAY",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.41Z"
   },
   {
    "id": 11428,
@@ -9648,6 +10233,15 @@
    "naf": "10.73Z"
   },
   {
+   "id": 32187,
+   "nom": "JESUS ODILE",
+   "cp": "73460",
+   "ville": "BONVILLARD",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.11Z"
+  },
+  {
    "id": 34181,
    "nom": "LES TRIANDINES",
    "cp": "73160",
@@ -9678,7 +10272,7 @@
    "id": 80340,
    "nom": "G A E C LA FERME DES HERENS DE HAUTE-MAURIENNE",
    "cp": "73480",
-   "ville": "BONNEVAL SUR ARC",
+   "ville": "BONNEVAL-SUR-ARC",
    "decision": "a_verifier",
    "motif": "etablissement_ferme",
    "naf": "68.20A"
@@ -9720,6 +10314,15 @@
    "naf": "68.20B"
   },
   {
+   "id": 141941,
+   "nom": "MADAME MARION BAUDU",
+   "cp": "73660",
+   "ville": "LA CHAPELLE",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "85.59A"
+  },
+  {
    "id": 159785,
    "nom": "LES ATELIERS DE MAURIENNE",
    "cp": "73300",
@@ -9727,6 +10330,15 @@
    "decision": "a_verifier",
    "motif": "association",
    "naf": "94.99Z"
+  },
+  {
+   "id": 166958,
+   "nom": "PONCET NICOLAS",
+   "cp": "73800",
+   "ville": "les marches",
+   "decision": "a_verifier",
+   "motif": "commerce_ou_transformation",
+   "naf": "47.22Z"
   },
   {
    "id": 11911,
@@ -10278,6 +10890,15 @@
    "naf": "85.59B"
   },
   {
+   "id": 146600,
+   "nom": "GAEC DU PLATEAU MOTHAIS",
+   "cp": "79800",
+   "ville": "LA MOTHE-SAINT-HERAY",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.46Z"
+  },
+  {
    "id": 147458,
    "nom": "PRYSMICKI Laurent - LES JARDINS DU COUDRE",
    "cp": "79120",
@@ -10357,15 +10978,6 @@
    "decision": "a_verifier",
    "motif": "etablissement_ferme",
    "naf": "01.13Z"
-  },
-  {
-   "id": 46263,
-   "nom": "DE CAZES-HAUT THOMAS Laurent",
-   "cp": "81220",
-   "ville": "TEYSSODE",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.45Z"
   },
   {
    "id": 48282,
@@ -10759,8 +11371,8 @@
    "nom": "GAUDINI OLIVIER - LA FERME DES TROIS GEAIS",
    "cp": "83136",
    "ville": "FORCALQUEIRET",
-   "decision": "a_verifier",
-   "motif": "commerce_ou_transformation",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
    "naf": "56.10C"
   },
   {
@@ -10971,6 +11583,15 @@
    "naf": "10.39A"
   },
   {
+   "id": 140326,
+   "nom": "MONSIEUR CLEMENT MAILLET",
+   "cp": "84220",
+   "ville": "ROUSSILLON",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "81.30Z"
+  },
+  {
    "id": 141937,
    "nom": "ESAT DE L'OLIVIER CHARMASSON Pierre",
    "cp": "84320",
@@ -11142,6 +11763,15 @@
    "naf": "47.81Z"
   },
   {
+   "id": 71394,
+   "nom": "LA VOIE FERREE GANDRILLON Teddy",
+   "cp": "85240",
+   "ville": "PUY-DE-SERRE",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.47Z"
+  },
+  {
    "id": 90004,
    "nom": "LYCEE AGRICOLE LUCON-PETRE",
    "cp": "85400",
@@ -11304,6 +11934,15 @@
    "naf": "10.39B"
   },
   {
+   "id": 39040,
+   "nom": "BEAUFILS BERNARD",
+   "cp": "87160",
+   "ville": "Saint Georges les Landes",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.42Z"
+  },
+  {
    "id": 42063,
    "nom": "EPL LIMOGES et NORD HAUTE VIENNE",
    "cp": "87430",
@@ -11356,6 +11995,15 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "11.05Z"
+  },
+  {
+   "id": 141867,
+   "nom": "PONTE PETRA - ZIGZAG JARDIN DE CHAUCHER",
+   "cp": "87130",
+   "ville": "CHATEAUNEUF-LA-FORET",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.13Z"
   },
   {
    "id": 164563,
@@ -11763,5 +12411,5 @@
    "naf": "68.20B"
   }
  ],
- "restantAInterroger": 21408
+ "restantAInterroger": 0
 }
