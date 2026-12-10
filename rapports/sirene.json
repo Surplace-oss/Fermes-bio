@@ -1,7 +1,7 @@
 {
- "date": "2026-12-09",
- "verifiees": 30165,
- "sansSiret": 425,
+ "date": "2026-12-10",
+ "verifiees": 30183,
+ "sansSiret": 422,
  "exclues": {
   "entreprise_fermee": 141,
   "collectivite_ou_etat": 4,
@@ -12,7 +12,7 @@
   "commerce_ou_transformation": 433,
   "activite_principale_non_agricole": 234,
   "etablissement_public": 95,
-  "etablissement_ferme": 113,
+  "etablissement_ferme": 112,
   "maintenue_holding_ou_finance": 4,
   "maintenue_collectivite_ou_etat": 4
  },
@@ -3555,6 +3555,15 @@
    "naf": "11.04Z"
   },
   {
+   "id": 31747,
+   "nom": "MONSIEUR DAVID LOUBET",
+   "cp": "26400",
+   "ville": "LA ROCHE SUR GRANE",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.45Z"
+  },
+  {
    "id": 33241,
    "nom": "MARGERIE",
    "cp": "26800",
@@ -3940,15 +3949,6 @@
    "decision": "a_verifier",
    "motif": "etablissement_public",
    "naf": "85.32Z"
-  },
-  {
-   "id": 11064,
-   "nom": "DU KERNIC",
-   "cp": "29430",
-   "ville": "PLOUNEVEZ-LOCHRIST",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.13Z"
   },
   {
    "id": 13588,
@@ -4912,15 +4912,6 @@
    "decision": "a_verifier",
    "motif": "etablissement_public",
    "naf": "85.32Z"
-  },
-  {
-   "id": 127676,
-   "nom": "MAS VIRGINIE MICHELE",
-   "cp": "31350",
-   "ville": "Gensac-de-Boulogne",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.30Z"
   },
   {
    "id": 127989,
