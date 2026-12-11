@@ -1,9 +1,9 @@
 {
- "date": "2026-12-10",
- "verifiees": 30183,
- "sansSiret": 422,
+ "date": "2026-12-11",
+ "verifiees": 30184,
+ "sansSiret": 421,
  "exclues": {
-  "entreprise_fermee": 141,
+  "entreprise_fermee": 139,
   "collectivite_ou_etat": 4,
   "holding_ou_finance": 2
  },
@@ -12,7 +12,7 @@
   "commerce_ou_transformation": 433,
   "activite_principale_non_agricole": 234,
   "etablissement_public": 95,
-  "etablissement_ferme": 112,
+  "etablissement_ferme": 111,
   "maintenue_holding_ou_finance": 4,
   "maintenue_collectivite_ou_etat": 4
  },
@@ -4599,15 +4599,6 @@
    "naf": "11.02B"
   },
   {
-   "id": 126059,
-   "nom": "GAVACH OLIVIER GHISLAIN ROBERT",
-   "cp": "30900",
-   "ville": "NIMES",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.13Z"
-  },
-  {
    "id": 139986,
    "nom": "AGROOF (SARL)",
    "cp": "30360",
@@ -7839,15 +7830,6 @@
    "naf": "88.10C"
   },
   {
-   "id": 101527,
-   "nom": "GOHIER VINCENT JULES JIM",
-   "cp": "53120",
-   "ville": "LEVARE",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.13Z"
-  },
-  {
    "id": 110158,
    "nom": "HALOUZE MARION CLAIRE",
    "cp": "53940",
@@ -9340,15 +9322,6 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "10.71C"
-  },
-  {
-   "id": 130230,
-   "nom": "JOURNE Jérôme",
-   "cp": "65150",
-   "ville": "Tuzaguet",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.13Z"
   },
   {
    "id": 160421,
