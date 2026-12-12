@@ -1,9 +1,9 @@
 {
- "date": "2026-12-11",
- "verifiees": 30184,
- "sansSiret": 421,
+ "date": "2026-12-12",
+ "verifiees": 30189,
+ "sansSiret": 420,
  "exclues": {
-  "entreprise_fermee": 139,
+  "entreprise_fermee": 140,
   "collectivite_ou_etat": 4,
   "holding_ou_finance": 2
  },
@@ -3751,6 +3751,15 @@
    "decision": "a_verifier",
    "motif": "etablissement_ferme",
    "naf": "68.20A"
+  },
+  {
+   "id": 131983,
+   "nom": "Rieu Sylvie",
+   "cp": "26510",
+   "ville": "Saint-May",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.28Z"
   },
   {
    "id": 134988,
