@@ -1,7 +1,7 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "verifiees": 30189,
- "sansSiret": 420,
+ "sansSiret": 419,
  "exclues": {
   "entreprise_fermee": 140,
   "collectivite_ou_etat": 4,
@@ -9,7 +9,7 @@
  },
  "signalees": {
   "association": 347,
-  "commerce_ou_transformation": 433,
+  "commerce_ou_transformation": 432,
   "activite_principale_non_agricole": 234,
   "etablissement_public": 95,
   "etablissement_ferme": 111,
@@ -10420,15 +10420,6 @@
    "decision": "a_verifier",
    "motif": "association",
    "naf": "94.99Z"
-  },
-  {
-   "id": 166395,
-   "nom": "VERMOREL Chloé - LA VALLEE DES ROSES",
-   "cp": "74500",
-   "ville": "Neuvecelle",
-   "decision": "a_verifier",
-   "motif": "commerce_ou_transformation",
-   "naf": "47.89Z"
   },
   {
    "id": 71949,

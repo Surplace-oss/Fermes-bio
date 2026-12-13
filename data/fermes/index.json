@@ -85,7 +85,7 @@
    "retenues": 617
   },
   "32": {
-   "totalAgenceBio": 3464,
+   "totalAgenceBio": 3463,
    "retenues": 542
   },
   "33": {
@@ -133,8 +133,8 @@
    "retenues": 333
   },
   "44": {
-   "totalAgenceBio": 3326,
-   "retenues": 711
+   "totalAgenceBio": 3325,
+   "retenues": 710
   },
   "45": {
    "totalAgenceBio": 736,
@@ -385,6 +385,6 @@
    "retenues": 203
   }
  },
- "fermesRetenues": 30463,
- "misAJour": "2026-12-12"
+ "fermesRetenues": 30462,
+ "misAJour": "2026-12-13"
 }
