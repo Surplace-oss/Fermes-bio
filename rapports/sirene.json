@@ -1,18 +1,18 @@
 {
- "date": "2026-12-13",
- "verifiees": 30189,
- "sansSiret": 419,
+ "date": "2026-12-14",
+ "verifiees": 30199,
+ "sansSiret": 413,
  "exclues": {
-  "entreprise_fermee": 140,
+  "entreprise_fermee": 139,
   "collectivite_ou_etat": 4,
   "holding_ou_finance": 2
  },
  "signalees": {
   "association": 347,
-  "commerce_ou_transformation": 432,
-  "activite_principale_non_agricole": 234,
+  "commerce_ou_transformation": 431,
+  "activite_principale_non_agricole": 235,
   "etablissement_public": 95,
-  "etablissement_ferme": 111,
+  "etablissement_ferme": 110,
   "maintenue_holding_ou_finance": 4,
   "maintenue_collectivite_ou_etat": 4
  },
@@ -1782,15 +1782,6 @@
    "naf": "70.22Z"
   },
   {
-   "id": 163463,
-   "nom": "LES JOUALS",
-   "cp": "13400",
-   "ville": "Aubagne",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "93.29Z"
-  },
-  {
    "id": 9087,
    "nom": "MAROQUESNE Romain",
    "cp": "14320",
@@ -2041,15 +2032,6 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "47.41Z"
-  },
-  {
-   "id": 96321,
-   "nom": "BETOULLE GEOFFREY GUY",
-   "cp": "16000",
-   "ville": "ANGOULEME",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.11Z"
   },
   {
    "id": 96630,
@@ -2952,15 +2934,6 @@
    "naf": "94.99Z"
   },
   {
-   "id": 163119,
-   "nom": "BLUMEN SARL MULLER Antoine et GENTY Justine",
-   "cp": "22410",
-   "ville": "Plourhan",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.30Z"
-  },
-  {
    "id": 4663,
    "nom": "FERME DE SAINTARY",
    "cp": "23140",
@@ -3537,15 +3510,6 @@
    "naf": "47.76Z"
   },
   {
-   "id": 14274,
-   "nom": "MERINO DIAZ GILBERT",
-   "cp": "26400",
-   "ville": "DIVAJEU",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.24Z"
-  },
-  {
    "id": 31688,
    "nom": "MONSIEUR FREDERIC HERR",
    "cp": "26150",
@@ -3996,15 +3960,6 @@
    "naf": "01.13Z"
   },
   {
-   "id": 40981,
-   "nom": "MELLAC Jérôme",
-   "cp": "29140",
-   "ville": "Rosporden",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.13Z"
-  },
-  {
    "id": 43460,
    "nom": "PLANTAREE",
    "cp": "29410",
@@ -4228,6 +4183,15 @@
    "decision": "a_verifier",
    "motif": "etablissement_ferme",
    "naf": "01.30Z"
+  },
+  {
+   "id": 167205,
+   "nom": "Fleur Bleue",
+   "cp": "29880",
+   "ville": "Guissény",
+   "decision": "a_verifier",
+   "motif": "commerce_ou_transformation",
+   "naf": "47.89Z"
   },
   {
    "id": 33920,
@@ -4858,15 +4822,6 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "47.89Z"
-  },
-  {
-   "id": 60074,
-   "nom": "RODRIGUEZ Cyril",
-   "cp": "31660",
-   "ville": "BUZET-SUR-TARN",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.13Z"
   },
   {
    "id": 73912,
@@ -5670,6 +5625,15 @@
    "naf": "01.42Z"
   },
   {
+   "id": 24403,
+   "nom": "LECHABLE FRANCIS JOSEPH",
+   "cp": "35420",
+   "ville": "Melle",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.11Z"
+  },
+  {
    "id": 31481,
    "nom": "C WEED AQUACULTURE",
    "cp": "35350",
@@ -5787,15 +5751,6 @@
    "naf": "56.30Z"
   },
   {
-   "id": 127461,
-   "nom": "DUST - DEPLOIEMENT UTOPIQUE SUR TERRE SANZ Nicolas",
-   "cp": "35420",
-   "ville": "Louvigne du Desert",
-   "decision": "a_verifier",
-   "motif": "association",
-   "naf": "01.25Z"
-  },
-  {
    "id": 132668,
    "nom": "GALLAIS YOHANN",
    "cp": "35320",
@@ -5821,6 +5776,15 @@
    "decision": "a_verifier",
    "motif": "association",
    "naf": "88.99B"
+  },
+  {
+   "id": 151028,
+   "nom": "ESAT LA SIMONIERE",
+   "cp": "35630",
+   "ville": "SAINT-SYMPHORIEN",
+   "decision": "a_verifier",
+   "motif": "association",
+   "naf": "87.20A"
   },
   {
    "id": 160597,
@@ -6082,15 +6046,6 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "10.72Z"
-  },
-  {
-   "id": 160221,
-   "nom": "MONSIEUR F LIX PORTELLO",
-   "cp": "38140",
-   "ville": "Apprieu",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.45Z"
   },
   {
    "id": 162214,
@@ -6494,7 +6449,7 @@
    "cp": "42680",
    "ville": "Saint Marcellin en Forez",
    "decision": "a_verifier",
-   "motif": "commerce_ou_transformation",
+   "motif": "etablissement_ferme",
    "naf": "11.01Z"
   },
   {
@@ -7110,13 +7065,22 @@
    "naf": "85.32Z"
   },
   {
-   "id": 36723,
-   "nom": "MALATESTA PATRICK JACQUES",
-   "cp": "47300",
-   "ville": "VILLENEUVE-SUR-LOT",
+   "id": 14132,
+   "nom": "MARTIN Marie-Thérèse",
+   "cp": "47470",
+   "ville": "BEAUVILLE",
    "decision": "exclue",
    "motif": "entreprise_fermee",
-   "naf": "01.47Z"
+   "naf": "01.11Z"
+  },
+  {
+   "id": 15017,
+   "nom": "RIGAL THIERRY",
+   "cp": "47470",
+   "ville": "BEAUVILLE",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.11Z"
   },
   {
    "id": 80853,
@@ -7929,15 +7893,6 @@
    "naf": "88.99B"
   },
   {
-   "id": 139716,
-   "nom": "Aubriat Michelle",
-   "cp": "54290",
-   "ville": "velle sur moselle",
-   "decision": "a_verifier",
-   "motif": "commerce_ou_transformation",
-   "naf": "10.83Z"
-  },
-  {
    "id": 147337,
    "nom": "INES INSERTION ZOLA ET LOTHAR",
    "cp": "54300",
@@ -7972,15 +7927,6 @@
    "decision": "a_verifier",
    "motif": "activite_principale_non_agricole",
    "naf": "68.20B"
-  },
-  {
-   "id": 2762,
-   "nom": "LE GLATIN THOMAS",
-   "cp": "56160",
-   "ville": "PLOERDUT",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.49Z"
   },
   {
    "id": 7343,
@@ -8917,6 +8863,15 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "46.22Z"
+  },
+  {
+   "id": 16594,
+   "nom": "CRISPET Gregory",
+   "cp": "63340",
+   "ville": "VICHEL",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.11Z"
   },
   {
    "id": 35534,
@@ -9900,6 +9855,15 @@
    "naf": "94.99Z"
   },
   {
+   "id": 68530,
+   "nom": "LE CROISSANT FERTILE MIGNARD Denis",
+   "cp": "69440",
+   "ville": "MORNANT",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.11Z"
+  },
+  {
    "id": 90548,
    "nom": "MONSIEUR BENOIT BESSON",
    "cp": "69270",
@@ -10152,6 +10116,15 @@
    "naf": "11.07B"
   },
   {
+   "id": 7717,
+   "nom": "CORDEAU OLIVIER",
+   "cp": "72650",
+   "ville": "LA CHAPELLE SAINT AUBIN",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.11Z"
+  },
+  {
    "id": 13267,
    "nom": "SARL DUMA",
    "cp": "72320",
@@ -10306,12 +10279,21 @@
   },
   {
    "id": 166958,
-   "nom": "PONCET NICOLAS",
+   "nom": "MONSIEUR NICOLAS PONCET",
    "cp": "73800",
-   "ville": "les marches",
+   "ville": "PORTE-DE-SAVOIE",
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "47.22Z"
+  },
+  {
+   "id": 167130,
+   "nom": "ORANGERIE",
+   "cp": "73290",
+   "ville": "LA MOTTE-SERVOLEX",
+   "decision": "a_verifier",
+   "motif": "activite_principale_non_agricole",
+   "naf": "68.20B"
   },
   {
    "id": 11911,
@@ -11140,15 +11122,6 @@
    "decision": "a_verifier",
    "motif": "activite_principale_non_agricole",
    "naf": "68.20B"
-  },
-  {
-   "id": 130608,
-   "nom": "amanda menet",
-   "cp": "82110",
-   "ville": "Lauzerte",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.11Z"
   },
   {
    "id": 7234,
@@ -12094,6 +12067,15 @@
    "decision": "a_verifier",
    "motif": "association",
    "naf": "85.59B"
+  },
+  {
+   "id": 13792,
+   "nom": "LES PRES FLEURIS BRUNET Jean-Bertrand",
+   "cp": "89150",
+   "ville": "DOLLOT",
+   "decision": "a_verifier",
+   "motif": "etablissement_ferme",
+   "naf": "01.11Z"
   },
   {
    "id": 14171,
