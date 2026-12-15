@@ -1,18 +1,18 @@
 {
- "date": "2026-12-14",
- "verifiees": 30199,
+ "date": "2026-12-15",
+ "verifiees": 30203,
  "sansSiret": 413,
  "exclues": {
-  "entreprise_fermee": 139,
+  "entreprise_fermee": 138,
   "collectivite_ou_etat": 4,
   "holding_ou_finance": 2
  },
  "signalees": {
   "association": 347,
   "commerce_ou_transformation": 431,
-  "activite_principale_non_agricole": 235,
+  "activite_principale_non_agricole": 234,
   "etablissement_public": 95,
-  "etablissement_ferme": 110,
+  "etablissement_ferme": 109,
   "maintenue_holding_ou_finance": 4,
   "maintenue_collectivite_ou_etat": 4
  },
@@ -190,7 +190,7 @@
   },
   {
    "id": 31492,
-   "nom": "BROCHIER FRANCOISE DANIELLE",
+   "nom": "BROCHIER FRANCOISE",
    "cp": "04190",
    "ville": "LES MEES",
    "decision": "exclue",
@@ -271,7 +271,7 @@
   },
   {
    "id": 126625,
-   "nom": "FLORENS GISLAIN CYRIL",
+   "nom": "FLORENS GISLAIN",
    "cp": "04330",
    "ville": "BLIEUX",
    "decision": "exclue",
@@ -280,7 +280,7 @@
   },
   {
    "id": 145780,
-   "nom": "LANTEAUME NICOLAS OLIVIER MARIE",
+   "nom": "LANTEAUME NICOLAS",
    "cp": "04100",
    "ville": "MANOSQUE",
    "decision": "a_verifier",
@@ -316,7 +316,7 @@
   },
   {
    "id": 45477,
-   "nom": "PINET REGINE MARIE-HELENE RENEE",
+   "nom": "PINET REGINE",
    "cp": "05140",
    "ville": "LA BEAUME",
    "decision": "exclue",
@@ -559,7 +559,7 @@
   },
   {
    "id": 148453,
-   "nom": "ASCENZI MICKAEL PIERRE MARC",
+   "nom": "ASCENZI MICKAEL",
    "cp": "06450",
    "ville": "Lantosque",
    "decision": "a_verifier",
@@ -847,7 +847,7 @@
   },
   {
    "id": 164313,
-   "nom": "ELDIN FLORENT LOU LEO",
+   "nom": "ELDIN FLORENT",
    "cp": "07270",
    "ville": "Nozières",
    "decision": "a_verifier",
@@ -1018,7 +1018,7 @@
   },
   {
    "id": 115573,
-   "nom": "DEROO VIVANT GREGOIRE MARIE",
+   "nom": "DEROO VIVANT",
    "cp": "09200",
    "ville": "SAINT-GIRONS",
    "decision": "exclue",
@@ -1369,7 +1369,7 @@
   },
   {
    "id": 15924,
-   "nom": "SOUCHON GILLES REMI JEAN",
+   "nom": "SOUCHON GILLES",
    "cp": "12550",
    "ville": "MARTRIN",
    "decision": "exclue",
@@ -1486,7 +1486,7 @@
   },
   {
    "id": 131407,
-   "nom": "GABRIEL ROMAIN PAUL",
+   "nom": "GABRIEL ROMAIN",
    "cp": "12390",
    "ville": "RIGNAC",
    "decision": "a_verifier",
@@ -1495,7 +1495,7 @@
   },
   {
    "id": 132015,
-   "nom": "CLERMONT CHANTAL MARIE",
+   "nom": "CLERMONT CHANTAL",
    "cp": "12140",
    "ville": "SAINT-HIPPOLYTE",
    "decision": "exclue",
@@ -1567,7 +1567,7 @@
   },
   {
    "id": 12104,
-   "nom": "GUIGUES FRANCIS JEAN-PAUL",
+   "nom": "GUIGUES FRANCIS",
    "cp": "13130",
    "ville": "BERRE L'ETANG",
    "decision": "a_verifier",
@@ -1612,7 +1612,7 @@
   },
   {
    "id": 36472,
-   "nom": "CERULEI BORIS CEDRIC",
+   "nom": "CERULEI BORIS",
    "cp": "13940",
    "ville": "MOLLEGES",
    "decision": "a_verifier",
@@ -1672,15 +1672,6 @@
    "decision": "a_verifier",
    "motif": "association",
    "naf": "01.13Z"
-  },
-  {
-   "id": 100593,
-   "nom": "PUISEUX Olivier",
-   "cp": "13090",
-   "ville": "Aix-en-Provence",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.26Z"
   },
   {
    "id": 104215,
@@ -1765,7 +1756,7 @@
   },
   {
    "id": 152418,
-   "nom": "DURRBACH ANTOINE LUCIEN",
+   "nom": "DURRBACH ANTOINE",
    "cp": "13630",
    "ville": "EYRAGUES",
    "decision": "a_verifier",
@@ -1837,7 +1828,7 @@
   },
   {
    "id": 52260,
-   "nom": "BOURRIENNE FLORIAN GERMAIN ADRI",
+   "nom": "BOURRIENNE FLORIAN",
    "cp": "14140",
    "ville": "MONTVIETTE",
    "decision": "a_verifier",
@@ -2980,7 +2971,7 @@
   },
   {
    "id": 120653,
-   "nom": "LONGEAUD SANDRA ELIANE JULIA",
+   "nom": "LONGEAUD SANDRA",
    "cp": "23000",
    "ville": "Saint-Fiel",
    "decision": "exclue",
@@ -3124,7 +3115,7 @@
   },
   {
    "id": 44381,
-   "nom": "GUIGNARD AURELIE CATHERINE PAULINE",
+   "nom": "GUIGNARD AURELIE",
    "cp": "24520",
    "ville": "LAMONZIE-MONTASTRUC",
    "decision": "a_verifier",
@@ -3133,7 +3124,7 @@
   },
   {
    "id": 45092,
-   "nom": "MANSEAU RICHARD MICHEL RENE",
+   "nom": "MANSEAU RICHARD",
    "cp": "24260",
    "ville": "Saint Felix de Reillac et Mort",
    "decision": "a_verifier",
@@ -3169,7 +3160,7 @@
   },
   {
    "id": 50203,
-   "nom": "DUMON JOHAN HENRI JOZEF",
+   "nom": "DUMON JOHAN",
    "cp": "24470",
    "ville": "ST PARDOUX LA RIVIERE",
    "decision": "exclue",
@@ -3457,7 +3448,7 @@
   },
   {
    "id": 5328,
-   "nom": "FLANDRIN DIDIER MICHEL PIERRE",
+   "nom": "FLANDRIN DIDIER",
    "cp": "26700",
    "ville": "PIERRELATTE",
    "decision": "a_verifier",
@@ -4240,7 +4231,7 @@
   },
   {
    "id": 50249,
-   "nom": "MONDOLONI MARYSE SERAPHINE",
+   "nom": "MONDOLONI MARYSE",
    "cp": "20110",
    "ville": "PROPRIANO",
    "decision": "exclue",
@@ -4285,7 +4276,7 @@
   },
   {
    "id": 159342,
-   "nom": "MEQUIGNON THOMAS JOEL MANUEL",
+   "nom": "MEQUIGNON THOMAS",
    "cp": "20169",
    "ville": "BONIFACIO",
    "decision": "a_verifier",
@@ -4492,7 +4483,7 @@
   },
   {
    "id": 67786,
-   "nom": "FREALDO ERINO PIERRE",
+   "nom": "FREALDO ERINO",
    "cp": "30630",
    "ville": "MONCLUS",
    "decision": "exclue",
@@ -4537,7 +4528,7 @@
   },
   {
    "id": 100835,
-   "nom": "ROUX EVA CECILE",
+   "nom": "ROUX EVA",
    "cp": "30210",
    "ville": "COLLIAS",
    "decision": "a_verifier",
@@ -4564,7 +4555,7 @@
   },
   {
    "id": 123687,
-   "nom": "ESTABLET LAURENT ALEXIS REGIS",
+   "nom": "ESTABLET LAURENT",
    "cp": "30700",
    "ville": "SAINT QUENTIN LA POTERIE",
    "decision": "a_verifier",
@@ -4597,15 +4588,6 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "56.10C"
-  },
-  {
-   "id": 142331,
-   "nom": "THEODORE ARNAUD",
-   "cp": "30330",
-   "ville": "CAVILLARGUES",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.21Z"
   },
   {
    "id": 144070,
@@ -4717,7 +4699,7 @@
   },
   {
    "id": 19506,
-   "nom": "DASPET PATRICK PAUL HENRI",
+   "nom": "DASPET PATRICK",
    "cp": "31160",
    "ville": "ASPET",
    "decision": "exclue",
@@ -4744,7 +4726,7 @@
   },
   {
    "id": 41138,
-   "nom": "LOPEZ CHRISTOPHE PATRICE",
+   "nom": "LOPEZ CHRISTOPHE",
    "cp": "31420",
    "ville": "FRANCON",
    "decision": "a_verifier",
@@ -4753,7 +4735,7 @@
   },
   {
    "id": 42656,
-   "nom": "SOULE-CHEMELLO GILLES JEAN-CLAUDE",
+   "nom": "SOULE-CHEMELLO GILLES",
    "cp": "31510",
    "ville": "Barbazan",
    "decision": "a_verifier",
@@ -4897,7 +4879,7 @@
   },
   {
    "id": 144950,
-   "nom": "GELLY THOMAS VINCENT ROBERT",
+   "nom": "GELLY THOMAS",
    "cp": "31310",
    "ville": "MONTESQUIEU VOLVESTRE",
    "decision": "a_verifier",
@@ -4969,7 +4951,7 @@
   },
   {
    "id": 14357,
-   "nom": "MONTEAU MARIE CALINE ELEONORE",
+   "nom": "MONTEAU MARIE",
    "cp": "32320",
    "ville": "MONTESQUIOU",
    "decision": "exclue",
@@ -5005,7 +4987,7 @@
   },
   {
    "id": 38320,
-   "nom": "DIEUDONNE PASCAL JEAN BERNARD",
+   "nom": "DIEUDONNE PASCAL",
    "cp": "32300",
    "ville": "Labejan",
    "decision": "a_verifier",
@@ -5086,7 +5068,7 @@
   },
   {
    "id": 85708,
-   "nom": "RENAUDIER SYLVAIN JEAN PAUL",
+   "nom": "RENAUDIER SYLVAIN",
    "cp": "32140",
    "ville": "Chelan",
    "decision": "a_verifier",
@@ -5257,7 +5239,7 @@
   },
   {
    "id": 120453,
-   "nom": "DISSON LAURENT MARCEL",
+   "nom": "DISSON LAURENT",
    "cp": "33240",
    "ville": "SAINT-GERMAIN-DE-LA-RIVIERE",
    "decision": "a_verifier",
@@ -5338,7 +5320,7 @@
   },
   {
    "id": 147737,
-   "nom": "MORVAN DENIS SERGE MARCEL",
+   "nom": "MORVAN DENIS",
    "cp": "33240",
    "ville": "VERAC",
    "decision": "a_verifier",
@@ -5446,7 +5428,7 @@
   },
   {
    "id": 47717,
-   "nom": "METAIS CHANTAL MARIE NICOLE",
+   "nom": "METAIS CHANTAL",
    "cp": "34380",
    "ville": "CAUSSE-DE-LA-SELLE",
    "decision": "exclue",
@@ -5545,7 +5527,7 @@
   },
   {
    "id": 130148,
-   "nom": "SALLES GUILHEM OLIVIER AUGUSTIN",
+   "nom": "SALLES GUILHEM",
    "cp": "34800",
    "ville": "CLERMONT L'HERAULT",
    "decision": "a_verifier",
@@ -5554,7 +5536,7 @@
   },
   {
    "id": 135931,
-   "nom": "PORAS GHISLAINE JANE EVELYNE",
+   "nom": "PORAS GHISLAINE",
    "cp": "34390",
    "ville": "Saint-Martin-de-l'Arçon",
    "decision": "exclue",
@@ -5626,7 +5608,7 @@
   },
   {
    "id": 24403,
-   "nom": "LECHABLE FRANCIS JOSEPH",
+   "nom": "LECHABLE FRANCIS",
    "cp": "35420",
    "ville": "Melle",
    "decision": "a_verifier",
@@ -5869,7 +5851,7 @@
   },
   {
    "id": 161634,
-   "nom": "PERRIN NICOLAS ANDRE JEAN",
+   "nom": "PERRIN NICOLAS",
    "cp": "37120",
    "ville": "RAZINES",
    "decision": "a_verifier",
@@ -5923,7 +5905,7 @@
   },
   {
    "id": 40496,
-   "nom": "MAGAL MAUDE MYRIAM",
+   "nom": "MAGAL MAUDE",
    "cp": "38110",
    "ville": "Saint Didier de la Tour",
    "decision": "a_verifier",
@@ -6022,7 +6004,7 @@
   },
   {
    "id": 118704,
-   "nom": "BELTRANDO CLAIRE ANNE",
+   "nom": "BELTRANDO CLAIRE",
    "cp": "38380",
    "ville": "Miribel les Echelles",
    "decision": "exclue",
@@ -6076,7 +6058,7 @@
   },
   {
    "id": 42181,
-   "nom": "DEROZE GERMAIN HENRI",
+   "nom": "DEROZE GERMAIN",
    "cp": "39300",
    "ville": "VANNOZ",
    "decision": "exclue",
@@ -6238,7 +6220,7 @@
   },
   {
    "id": 122152,
-   "nom": "LECONTE YANN DOMINIQUE",
+   "nom": "LECONTE YANN",
    "cp": "40110",
    "ville": "ARENGOSSE",
    "decision": "exclue",
@@ -6319,7 +6301,7 @@
   },
   {
    "id": 87624,
-   "nom": "MONTHIOUX LUCIE VALENTINE",
+   "nom": "MONTHIOUX LUCIE",
    "cp": "41270",
    "ville": "BOURSAY",
    "decision": "a_verifier",
@@ -6535,7 +6517,7 @@
   },
   {
    "id": 39068,
-   "nom": "BOUDON PHILIPPE JEAN CLAUDE",
+   "nom": "BOUDON PHILIPPE",
    "cp": "43100",
    "ville": "SAINT-JUST-PRES-BRIOUDE",
    "decision": "a_verifier",
@@ -7255,7 +7237,7 @@
   },
   {
    "id": 10522,
-   "nom": "PIGNOLET CHRISTIAN REGIS",
+   "nom": "PIGNOLET CHRISTIAN",
    "cp": "49230",
    "ville": "ST GERMAIN SUR MOINE",
    "decision": "a_verifier",
@@ -7273,7 +7255,7 @@
   },
   {
    "id": 14531,
-   "nom": "ORAN NICOLAS GILLES",
+   "nom": "ORAN NICOLAS",
    "cp": "49630",
    "ville": "LOIRE-AUTHION",
    "decision": "a_verifier",
@@ -7534,7 +7516,7 @@
   },
   {
    "id": 33621,
-   "nom": "POINCHEVAL LUCIE FABIENNE DELPHINE",
+   "nom": "POINCHEVAL LUCIE",
    "cp": "50510",
    "ville": "HUDIMESNIL",
    "decision": "a_verifier",
@@ -7642,7 +7624,7 @@
   },
   {
    "id": 166610,
-   "nom": "MICHALAK JASON AYMERIC DUNCAN",
+   "nom": "MICHALAK JASON",
    "cp": "50490",
    "ville": "MONTCUIT",
    "decision": "a_verifier",
@@ -7786,7 +7768,7 @@
   },
   {
    "id": 38383,
-   "nom": "PONTON ANTOINE PHILIPE",
+   "nom": "PONTON ANTOINE",
    "cp": "53600",
    "ville": "SAINT-GEORGES-SUR-ERVE",
    "decision": "exclue",
@@ -7804,7 +7786,7 @@
   },
   {
    "id": 110158,
-   "nom": "HALOUZE MARION CLAIRE",
+   "nom": "HALOUZE MARION",
    "cp": "53940",
    "ville": "SAINT-BERTHEVIN",
    "decision": "a_verifier",
@@ -8200,7 +8182,7 @@
   },
   {
    "id": 52254,
-   "nom": "BOURGUIGNON CHRISTOPHE JEAN",
+   "nom": "BOURGUIGNON CHRISTOPHE",
    "cp": "57590",
    "ville": "TINCRY",
    "decision": "exclue",
@@ -8470,7 +8452,7 @@
   },
   {
    "id": 128237,
-   "nom": "WISSOCQ LUCAS PHILIPPE LOUIS",
+   "nom": "WISSOCQ LUCAS",
    "cp": "59630",
    "ville": "LOOBERGHE",
    "decision": "a_verifier",
@@ -8605,7 +8587,7 @@
   },
   {
    "id": 11811,
-   "nom": "FUCHE KARL PIERRE",
+   "nom": "FUCHE KARL",
    "cp": "61290",
    "ville": "BIZOU",
    "decision": "a_verifier",
@@ -8730,15 +8712,6 @@
    "naf": "11.03Z"
   },
   {
-   "id": 144057,
-   "nom": "LUCIE ROBLOT",
-   "cp": "61110",
-   "ville": "COUR-MAUGIS SUR HUISNE",
-   "decision": "a_verifier",
-   "motif": "activite_principale_non_agricole",
-   "naf": "70.21Z"
-  },
-  {
    "id": 155814,
    "nom": "GAEC MAISON SALLARD",
    "cp": "61600",
@@ -8749,7 +8722,7 @@
   },
   {
    "id": 158353,
-   "nom": "BOURGEOIS AURELIEN LOUIS ANSBERT",
+   "nom": "BOURGEOIS AURELIEN",
    "cp": "61130",
    "ville": "DAME-MARIE",
    "decision": "a_verifier",
@@ -9433,7 +9406,7 @@
   },
   {
    "id": 110492,
-   "nom": "CAUSADIAS NICOLAS JOSE PAUL",
+   "nom": "CAUSADIAS NICOLAS",
    "cp": "66690",
    "ville": "PALAU-DEL-VIDRE",
    "decision": "a_verifier",
@@ -9991,7 +9964,7 @@
   },
   {
    "id": 44613,
-   "nom": "BLANCHARD ALOIS FIRMIN",
+   "nom": "BLANCHARD ALOIS",
    "cp": "71460",
    "ville": "BURZY",
    "decision": "a_verifier",
@@ -10207,7 +10180,7 @@
   },
   {
    "id": 60678,
-   "nom": "GACHET CORINNE JOSIANE",
+   "nom": "GACHET CORINNE",
    "cp": "73360",
    "ville": "SAINT CHRISTOPHE",
    "decision": "a_verifier",
@@ -10576,7 +10549,7 @@
   },
   {
    "id": 3301,
-   "nom": "KERFRIDEN JEAN ALAIN",
+   "nom": "KERFRIDEN JEAN",
    "cp": "77820",
    "ville": "Le Chtelet-en-Brie",
    "decision": "exclue",
@@ -10657,7 +10630,7 @@
   },
   {
    "id": 163741,
-   "nom": "DE LASSUS SAINT GENIES ARTHUR JEAN EMMANUEL",
+   "nom": "DE LASSUS SAINT GENIES ARTHUR",
    "cp": "77130",
    "ville": "FORGES",
    "decision": "a_verifier",
@@ -10945,7 +10918,7 @@
   },
   {
    "id": 57086,
-   "nom": "TEOTSKI AUBIN FLORENTIN",
+   "nom": "TEOTSKI AUBIN",
    "cp": "81120",
    "ville": "Terre-de-Bancalié",
    "decision": "a_verifier",
@@ -10990,7 +10963,7 @@
   },
   {
    "id": 86628,
-   "nom": "PASTRE DORIAN OLIVIER RODOLPHE",
+   "nom": "PASTRE DORIAN",
    "cp": "81360",
    "ville": "MONTREDON LABESSONNIE",
    "decision": "exclue",
@@ -11251,7 +11224,7 @@
   },
   {
    "id": 130991,
-   "nom": "DESPERT ETIENNE ANDRE OCTAVE",
+   "nom": "DESPERT ETIENNE",
    "cp": "83840",
    "ville": "Trigance",
    "decision": "a_verifier",
@@ -11764,7 +11737,7 @@
   },
   {
    "id": 137016,
-   "nom": "LEON KEVIN JACQUES YVON",
+   "nom": "LEON KEVIN",
    "cp": "85000",
    "ville": "LA ROCHE-SUR-YON",
    "decision": "a_verifier",
@@ -11926,7 +11899,7 @@
   },
   {
    "id": 133381,
-   "nom": "WEISS REGIS PHILIPPE MARCEL",
+   "nom": "WEISS REGIS",
    "cp": "87150",
    "ville": "ORADOUR-SUR-VAYRES",
    "decision": "a_verifier",
@@ -12187,7 +12160,7 @@
   },
   {
    "id": 67605,
-   "nom": "VIALLON NATHALIE AGNES",
+   "nom": "VIALLON NATHALIE",
    "cp": "91410",
    "ville": "SAINT CYR SOUS DOURDAN",
    "decision": "a_verifier",
