@@ -1,9 +1,9 @@
 {
- "date": "2026-12-15",
- "verifiees": 30203,
+ "date": "2026-12-16",
+ "verifiees": 30204,
  "sansSiret": 413,
  "exclues": {
-  "entreprise_fermee": 138,
+  "entreprise_fermee": 139,
   "collectivite_ou_etat": 4,
   "holding_ou_finance": 2
  },
@@ -142,6 +142,15 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "10.71C"
+  },
+  {
+   "id": 38313,
+   "nom": "SANUDO DENIS PIERRE",
+   "cp": "03350",
+   "ville": "Cerilly",
+   "decision": "exclue",
+   "motif": "entreprise_fermee",
+   "naf": "01.45Z"
   },
   {
    "id": 130965,
