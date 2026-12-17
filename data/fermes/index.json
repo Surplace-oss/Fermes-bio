@@ -1,7 +1,7 @@
 {
  "departements": {
   "10": {
-   "totalAgenceBio": 664,
+   "totalAgenceBio": 665,
    "retenues": 83
   },
   "11": {
@@ -53,8 +53,8 @@
    "retenues": 235
   },
   "24": {
-   "totalAgenceBio": 2667,
-   "retenues": 751
+   "totalAgenceBio": 2669,
+   "retenues": 753
   },
   "25": {
    "totalAgenceBio": 746,
@@ -77,7 +77,7 @@
    "retenues": 726
   },
   "30": {
-   "totalAgenceBio": 3096,
+   "totalAgenceBio": 3097,
    "retenues": 723
   },
   "31": {
@@ -85,7 +85,7 @@
    "retenues": 619
   },
   "32": {
-   "totalAgenceBio": 3467,
+   "totalAgenceBio": 3469,
    "retenues": 540
   },
   "33": {
@@ -94,15 +94,15 @@
   },
   "34": {
    "totalAgenceBio": 3310,
-   "retenues": 740
+   "retenues": 741
   },
   "35": {
-   "totalAgenceBio": 2518,
+   "totalAgenceBio": 2519,
    "retenues": 563
   },
   "36": {
-   "totalAgenceBio": 564,
-   "retenues": 126
+   "totalAgenceBio": 565,
+   "retenues": 127
   },
   "37": {
    "totalAgenceBio": 1283,
@@ -133,8 +133,8 @@
    "retenues": 333
   },
   "44": {
-   "totalAgenceBio": 3326,
-   "retenues": 711
+   "totalAgenceBio": 3327,
+   "retenues": 712
   },
   "45": {
    "totalAgenceBio": 736,
@@ -145,8 +145,8 @@
    "retenues": 414
   },
   "47": {
-   "totalAgenceBio": 2068,
-   "retenues": 421
+   "totalAgenceBio": 2070,
+   "retenues": 423
   },
   "48": {
    "totalAgenceBio": 812,
@@ -177,7 +177,7 @@
    "retenues": 130
   },
   "55": {
-   "totalAgenceBio": 507,
+   "totalAgenceBio": 508,
    "retenues": 100
   },
   "56": {
@@ -189,7 +189,7 @@
    "retenues": 148
   },
   "58": {
-   "totalAgenceBio": 571,
+   "totalAgenceBio": 572,
    "retenues": 148
   },
   "59": {
@@ -301,7 +301,7 @@
    "retenues": 346
   },
   "86": {
-   "totalAgenceBio": 1128,
+   "totalAgenceBio": 1130,
    "retenues": 209
   },
   "87": {
@@ -361,11 +361,11 @@
    "retenues": 313
   },
   "06": {
-   "totalAgenceBio": 1482,
+   "totalAgenceBio": 1483,
    "retenues": 365
   },
   "08": {
-   "totalAgenceBio": 461,
+   "totalAgenceBio": 460,
    "retenues": 82
   },
   "07": {
@@ -385,6 +385,6 @@
    "retenues": 203
   }
  },
- "fermesRetenues": 30472,
- "misAJour": "2026-12-16"
+ "fermesRetenues": 30479,
+ "misAJour": "2026-12-17"
 }
