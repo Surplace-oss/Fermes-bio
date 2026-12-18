@@ -1,9 +1,9 @@
 {
- "date": "2026-12-17",
- "verifiees": 30210,
- "sansSiret": 414,
+ "date": "2026-12-18",
+ "verifiees": 30207,
+ "sansSiret": 413,
  "exclues": {
-  "entreprise_fermee": 139,
+  "entreprise_fermee": 136,
   "collectivite_ou_etat": 4,
   "holding_ou_finance": 2
  },
@@ -3339,15 +3339,6 @@
    "naf": "01.50Z"
   },
   {
-   "id": 140055,
-   "nom": "EYRAUD FRANCOIS",
-   "cp": "24310",
-   "ville": "BRANTOME EN PERIGORD",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.28Z"
-  },
-  {
    "id": 140338,
    "nom": "LOMBARDET LEA",
    "cp": "24260",
@@ -5542,15 +5533,6 @@
    "decision": "a_verifier",
    "motif": "etablissement_ferme",
    "naf": "01.13Z"
-  },
-  {
-   "id": 135931,
-   "nom": "PORAS GHISLAINE",
-   "cp": "34390",
-   "ville": "Saint-Martin-de-l'Arçon",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.21Z"
   },
   {
    "id": 141152,
@@ -8467,15 +8449,6 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "47.81Z"
-  },
-  {
-   "id": 132942,
-   "nom": "ENGSTER Pascal - SEP BIOTEAM",
-   "cp": "59231",
-   "ville": "GOUZEAUCOURT",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.11Z"
   },
   {
    "id": 133253,
