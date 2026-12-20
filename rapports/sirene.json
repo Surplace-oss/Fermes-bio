@@ -1,7 +1,7 @@
 {
- "date": "2026-12-19",
- "verifiees": 30217,
- "sansSiret": 411,
+ "date": "2026-12-20",
+ "verifiees": 30220,
+ "sansSiret": 410,
  "exclues": {
   "entreprise_fermee": 136,
   "collectivite_ou_etat": 4,
@@ -12,7 +12,7 @@
   "commerce_ou_transformation": 431,
   "activite_principale_non_agricole": 233,
   "etablissement_public": 95,
-  "etablissement_ferme": 109,
+  "etablissement_ferme": 108,
   "maintenue_holding_ou_finance": 4,
   "maintenue_collectivite_ou_etat": 4
  },
@@ -3769,15 +3769,6 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "47.81Z"
-  },
-  {
-   "id": 157923,
-   "nom": "YBANEZ ANTONIN",
-   "cp": "26190",
-   "ville": "Saint-Jean-en-Royans",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.49Z"
   },
   {
    "id": 546,
