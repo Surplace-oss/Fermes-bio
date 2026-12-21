@@ -1,6 +1,6 @@
 {
- "date": "2026-12-20",
- "verifiees": 30220,
+ "date": "2026-12-21",
+ "verifiees": 30223,
  "sansSiret": 410,
  "exclues": {
   "entreprise_fermee": 136,
@@ -12,7 +12,7 @@
   "commerce_ou_transformation": 431,
   "activite_principale_non_agricole": 233,
   "etablissement_public": 95,
-  "etablissement_ferme": 108,
+  "etablissement_ferme": 107,
   "maintenue_holding_ou_finance": 4,
   "maintenue_collectivite_ou_etat": 4
  },
@@ -4320,15 +4320,6 @@
    "naf": "11.02B"
   },
   {
-   "id": 164733,
-   "nom": "DEVESA Cindy - TERRE D'ANTAN",
-   "cp": "20228",
-   "ville": "Barrettali",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.13Z"
-  },
-  {
    "id": 11364,
    "nom": "EPLEFPA AGROCAMPUS Marie Durand NîMES RHODILHAN DOMAINE DE DONADILLE",
    "cp": "30230",
@@ -5500,7 +5491,7 @@
   },
   {
    "id": 129310,
-   "nom": "MAS D EMBOUYS",
+   "nom": "MAS D EMBOYS",
    "cp": "34000",
    "ville": "MONTPELLIER",
    "decision": "a_verifier",
