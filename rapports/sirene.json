@@ -1,18 +1,18 @@
 {
- "date": "2026-12-21",
- "verifiees": 30223,
+ "date": "2026-12-22",
+ "verifiees": 30216,
  "sansSiret": 410,
  "exclues": {
-  "entreprise_fermee": 136,
+  "entreprise_fermee": 134,
   "collectivite_ou_etat": 4,
   "holding_ou_finance": 2
  },
  "signalees": {
   "association": 347,
-  "commerce_ou_transformation": 431,
+  "commerce_ou_transformation": 432,
   "activite_principale_non_agricole": 233,
   "etablissement_public": 95,
-  "etablissement_ferme": 107,
+  "etablissement_ferme": 106,
   "maintenue_holding_ou_finance": 4,
   "maintenue_collectivite_ou_etat": 4
  },
@@ -1240,6 +1240,15 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "47.25Z"
+  },
+  {
+   "id": 71321,
+   "nom": "CAMILLE PARISEL",
+   "cp": "11130",
+   "ville": "Sigean",
+   "decision": "a_verifier",
+   "motif": "commerce_ou_transformation",
+   "naf": "10.39B"
   },
   {
    "id": 95132,
@@ -3265,15 +3274,6 @@
    "decision": "exclue",
    "motif": "entreprise_fermee",
    "naf": "01.45Z"
-  },
-  {
-   "id": 127972,
-   "nom": "THIRION Paul - LE MIEL NOIR",
-   "cp": "24100",
-   "ville": "Bergerac",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.49Z"
   },
   {
    "id": 130303,
@@ -6393,9 +6393,9 @@
    "id": 86890,
    "nom": "MAISON 16",
    "cp": "42680",
-   "ville": "Saint Marcellin en Forez",
+   "ville": "SAINT-MARCELLIN-EN-FOREZ",
    "decision": "a_verifier",
-   "motif": "etablissement_ferme",
+   "motif": "commerce_ou_transformation",
    "naf": "11.01Z"
   },
   {
@@ -9387,15 +9387,6 @@
    "naf": "01.21Z"
   },
   {
-   "id": 137703,
-   "nom": "PUJOL HENRI",
-   "cp": "66370",
-   "ville": "PEZILLA LA RIVIÈRE",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.13Z"
-  },
-  {
    "id": 138190,
    "nom": "Maraichage Arboriculture",
    "cp": "66550",
@@ -9556,15 +9547,6 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "47.81Z"
-  },
-  {
-   "id": 51650,
-   "nom": "C PASSIFLORA",
-   "cp": "68390",
-   "ville": "Baldersheim",
-   "decision": "a_verifier",
-   "motif": "commerce_ou_transformation",
-   "naf": "56.21Z"
   },
   {
    "id": 83193,
@@ -10118,8 +10100,8 @@
   {
    "id": 34181,
    "nom": "LES TRIANDINES",
-   "cp": "73160",
-   "ville": "Cognin",
+   "cp": "73290",
+   "ville": "La Motte-Servolex",
    "decision": "a_verifier",
    "motif": "association",
    "naf": "94.99Z"
@@ -10270,7 +10252,7 @@
   },
   {
    "id": 32288,
-   "nom": "MONSIEUR JEAN-MARC BLANDIN",
+   "nom": "BLANDIN JEAN",
    "cp": "74270",
    "ville": "MARLIOZ",
    "decision": "a_verifier",
