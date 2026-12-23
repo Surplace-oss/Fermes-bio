@@ -54,35 +54,35 @@
   },
   "24": {
    "totalAgenceBio": 2671,
-   "retenues": 754
+   "retenues": 755
   },
   "25": {
    "totalAgenceBio": 746,
    "retenues": 167
   },
   "26": {
-   "totalAgenceBio": 3291,
-   "retenues": 943
+   "totalAgenceBio": 3292,
+   "retenues": 942
   },
   "27": {
-   "totalAgenceBio": 654,
+   "totalAgenceBio": 655,
    "retenues": 124
   },
   "28": {
-   "totalAgenceBio": 532,
+   "totalAgenceBio": 533,
    "retenues": 85
   },
   "29": {
-   "totalAgenceBio": 2680,
+   "totalAgenceBio": 2681,
    "retenues": 726
   },
   "30": {
    "totalAgenceBio": 3097,
-   "retenues": 725
+   "retenues": 724
   },
   "31": {
-   "totalAgenceBio": 2866,
-   "retenues": 620
+   "totalAgenceBio": 2869,
+   "retenues": 621
   },
   "32": {
    "totalAgenceBio": 3470,
@@ -98,7 +98,7 @@
   },
   "35": {
    "totalAgenceBio": 2520,
-   "retenues": 563
+   "retenues": 564
   },
   "36": {
    "totalAgenceBio": 565,
@@ -133,11 +133,11 @@
    "retenues": 333
   },
   "44": {
-   "totalAgenceBio": 3328,
+   "totalAgenceBio": 3329,
    "retenues": 713
   },
   "45": {
-   "totalAgenceBio": 736,
+   "totalAgenceBio": 737,
    "retenues": 120
   },
   "46": {
@@ -181,7 +181,7 @@
    "retenues": 100
   },
   "56": {
-   "totalAgenceBio": 2250,
+   "totalAgenceBio": 2251,
    "retenues": 544
   },
   "57": {
@@ -194,7 +194,7 @@
   },
   "59": {
    "totalAgenceBio": 1807,
-   "retenues": 254
+   "retenues": 253
   },
   "60": {
    "totalAgenceBio": 614,
@@ -213,8 +213,8 @@
    "retenues": 389
   },
   "64": {
-   "totalAgenceBio": 2062,
-   "retenues": 555
+   "totalAgenceBio": 2063,
+   "retenues": 556
   },
   "65": {
    "totalAgenceBio": 946,
@@ -225,11 +225,11 @@
    "retenues": 487
   },
   "67": {
-   "totalAgenceBio": 1547,
-   "retenues": 240
+   "totalAgenceBio": 1548,
+   "retenues": 241
   },
   "68": {
-   "totalAgenceBio": 1346,
+   "totalAgenceBio": 1347,
    "retenues": 252
   },
   "69": {
@@ -257,11 +257,11 @@
    "retenues": 229
   },
   "75": {
-   "totalAgenceBio": 2270,
+   "totalAgenceBio": 2271,
    "retenues": 9
   },
   "76": {
-   "totalAgenceBio": 1010,
+   "totalAgenceBio": 1011,
    "retenues": 173
   },
   "77": {
@@ -282,7 +282,7 @@
   },
   "81": {
    "totalAgenceBio": 1777,
-   "retenues": 567
+   "retenues": 566
   },
   "82": {
    "totalAgenceBio": 1550,
@@ -290,7 +290,7 @@
   },
   "83": {
    "totalAgenceBio": 2386,
-   "retenues": 479
+   "retenues": 480
   },
   "84": {
    "totalAgenceBio": 2791,
@@ -301,7 +301,7 @@
    "retenues": 346
   },
   "86": {
-   "totalAgenceBio": 1130,
+   "totalAgenceBio": 1131,
    "retenues": 209
   },
   "87": {
@@ -346,7 +346,7 @@
   },
   "03": {
    "totalAgenceBio": 853,
-   "retenues": 207
+   "retenues": 206
   },
   "01": {
    "totalAgenceBio": 996,
@@ -365,11 +365,11 @@
    "retenues": 365
   },
   "08": {
-   "totalAgenceBio": 460,
+   "totalAgenceBio": 461,
    "retenues": 82
   },
   "07": {
-   "totalAgenceBio": 2237,
+   "totalAgenceBio": 2236,
    "retenues": 816
   },
   "09": {
@@ -377,14 +377,14 @@
    "retenues": 698
   },
   "2A": {
-   "totalAgenceBio": 433,
+   "totalAgenceBio": 437,
    "retenues": 140
   },
   "2B": {
-   "totalAgenceBio": 745,
+   "totalAgenceBio": 746,
    "retenues": 203
   }
  },
- "fermesRetenues": 30486,
- "misAJour": "2026-12-22"
+ "fermesRetenues": 30487,
+ "misAJour": "2026-12-23"
 }

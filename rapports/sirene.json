@@ -1,7 +1,7 @@
 {
- "date": "2026-12-22",
- "verifiees": 30216,
- "sansSiret": 410,
+ "date": "2026-12-23",
+ "verifiees": 30218,
+ "sansSiret": 409,
  "exclues": {
   "entreprise_fermee": 134,
   "collectivite_ou_etat": 4,
@@ -101,8 +101,8 @@
   {
    "id": 47989,
    "nom": "LYCEE AGRICOLE DE CREZANCY",
-   "cp": "02380",
-   "ville": "COUCY LA VILLE",
+   "cp": "02650",
+   "ville": "CREZANCY",
    "decision": "a_verifier",
    "motif": "etablissement_public",
    "naf": "85.32Z"
@@ -920,8 +920,8 @@
   {
    "id": 13777,
    "nom": "APAJH DE L'ARIEGE / LES JARDINS DU TERROIR",
-   "cp": "09160",
-   "ville": "MERCENAC",
+   "cp": "09120",
+   "ville": "MONTEGUT-PLANTAUREL",
    "decision": "a_verifier",
    "motif": "association",
    "naf": "87.20A"
@@ -1641,7 +1641,7 @@
    "id": 47067,
    "nom": "EARL MATTHIEU PUJOL",
    "cp": "13330",
-   "ville": "PELISSANNE",
+   "ville": "Pélissanne",
    "decision": "a_verifier",
    "motif": "etablissement_ferme",
    "naf": "01.13Z"
@@ -1685,8 +1685,8 @@
   {
    "id": 71254,
    "nom": "MYCOTOPIA (Association déclarée)",
-   "cp": "13006",
-   "ville": "MARSEILLE",
+   "cp": "13015",
+   "ville": "Marseille",
    "decision": "a_verifier",
    "motif": "association",
    "naf": "01.13Z"
@@ -1811,8 +1811,8 @@
   {
    "id": 16465,
    "nom": "VIT ACTIF",
-   "cp": "14290",
-   "ville": "Orbec",
+   "cp": "14420",
+   "ville": "POTIGNY",
    "decision": "a_verifier",
    "motif": "association",
    "naf": "01.13Z"
@@ -2009,8 +2009,8 @@
   {
    "id": 18213,
    "nom": "ARU - REGIE URBAINE",
-   "cp": "16000",
-   "ville": "Angoulême",
+   "cp": "16730",
+   "ville": "Trois Palis",
    "decision": "a_verifier",
    "motif": "association",
    "naf": "88.99B"
@@ -2604,7 +2604,7 @@
    "id": 96354,
    "nom": "HENOLI",
    "cp": "21640",
-   "ville": "GILLY LES CITEAUX",
+   "ville": "Gilly Les Citeaux",
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "46.34Z"
@@ -2910,7 +2910,7 @@
    "id": 127761,
    "nom": "ECOLE D'HORTICULTURE DE SAINT ILAN",
    "cp": "22360",
-   "ville": "Langueux",
+   "ville": "LANGUEUX",
    "decision": "a_verifier",
    "motif": "association",
    "naf": "85.32Z"
@@ -3621,7 +3621,7 @@
    "id": 69119,
    "nom": "M.CHAPOUTIER (PONEY ET SAINT AUBAN)",
    "cp": "26150",
-   "ville": "Ponet et Saint Auban",
+   "ville": "PONET ET SAINT AUBAN",
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "11.02B"
@@ -4052,8 +4052,8 @@
   {
    "id": 60615,
    "nom": "BIOCEAN SAS",
-   "cp": "29680",
-   "ville": "ROSCOFF",
+   "cp": "29250",
+   "ville": "Saint-Pol-de-Léon",
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "10.20Z"
@@ -4404,7 +4404,7 @@
    "id": 43891,
    "nom": "MACQ DAVID",
    "cp": "30500",
-   "ville": "Saint-Ambroix",
+   "ville": "Saint Ambroix",
    "decision": "a_verifier",
    "motif": "association",
    "naf": "85.59A"
@@ -4916,8 +4916,8 @@
   {
    "id": 10118,
    "nom": "RESEAU EXPER GERSOIS D AIDE REINSERTION (REGAR)",
-   "cp": "32300",
-   "ville": "ST MEDARD",
+   "cp": "32000",
+   "ville": "AUCH",
    "decision": "a_verifier",
    "motif": "association",
    "naf": "88.99B"
@@ -5150,8 +5150,8 @@
   {
    "id": 89918,
    "nom": "CO-ACTIONS COOPERATIVE D'ENTREPRENEUR.E.S SOLIDAIRES",
-   "cp": "33650",
-   "ville": "Saint Medard d'Eyrans",
+   "cp": "33350",
+   "ville": "Saint-Magne-de-Castillon",
    "decision": "a_verifier",
    "motif": "activite_principale_non_agricole",
    "naf": "82.99Z"
@@ -5420,8 +5420,8 @@
   {
    "id": 48615,
    "nom": "LAPHT PHYTOFRANCE",
-   "cp": "34131",
-   "ville": "CANDILLARGUES CEDEX",
+   "cp": "34130",
+   "ville": "CANDILLARGUES",
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "10.89Z"
@@ -6419,8 +6419,8 @@
   {
    "id": 149027,
    "nom": "EPLEFPA ROANNE CHERVE NOIRETABLE",
-   "cp": "42120",
-   "ville": "Perreux",
+   "cp": "42155",
+   "ville": "Ouches",
    "decision": "a_verifier",
    "motif": "etablissement_public",
    "naf": "85.32Z"
@@ -6870,7 +6870,7 @@
    "id": 50991,
    "nom": "DE PECH-REVEL ROBERT Pierre-Jean",
    "cp": "46170",
-   "ville": "Saint-Paul-Flaugnac",
+   "ville": "FLAUGNAC",
    "decision": "a_verifier",
    "motif": "activite_principale_non_agricole",
    "naf": "68.20B"
@@ -8255,8 +8255,8 @@
   {
    "id": 5443,
    "nom": "ESAT LA FERME DU PONT DE SAINS",
-   "cp": "59610",
-   "ville": "FERON",
+   "cp": "59132",
+   "ville": "Trelon",
    "decision": "a_verifier",
    "motif": "association",
    "naf": "87.90A"
@@ -8309,8 +8309,8 @@
   {
    "id": 47237,
    "nom": "LES SERRES DES PRES PICOTIN LO Nathalie",
-   "cp": "59279",
-   "ville": "Mardyck",
+   "cp": "59815",
+   "ville": "LESQUIN CEDEX",
    "decision": "a_verifier",
    "motif": "association",
    "naf": "01.13Z"
@@ -8741,8 +8741,8 @@
   {
    "id": 104173,
    "nom": "Campus agro-environnemental 62 Exploitation de Saint-Omer",
-   "cp": "62310",
-   "ville": "Radinghem",
+   "cp": "62217",
+   "ville": "Tilloy lès Mofflaines",
    "decision": "a_verifier",
    "motif": "etablissement_public",
    "naf": "85.32Z"
@@ -8831,8 +8831,8 @@
   {
    "id": 45788,
    "nom": "EPLEFPA de MARMILHAT",
-   "cp": "63370",
-   "ville": "LEMPDES",
+   "cp": "63510",
+   "ville": "Aulnat",
    "decision": "a_verifier",
    "motif": "etablissement_public",
    "naf": "85.32Z"
@@ -9048,7 +9048,7 @@
    "id": 61410,
    "nom": "EARL EL PALMERAL",
    "cp": "64240",
-   "ville": "La Bastide-Clairence",
+   "ville": "LABASTIDE CLAIRANCE",
    "decision": "exclue",
    "motif": "entreprise_fermee",
    "naf": "01.42Z"
@@ -9056,8 +9056,8 @@
   {
    "id": 68341,
    "nom": "ASSOCIATION TREBATU",
-   "cp": "64210",
-   "ville": "Arbonne",
+   "cp": "64130",
+   "ville": "Charritte-de-Bas",
    "decision": "a_verifier",
    "motif": "association",
    "naf": "01.45Z"
@@ -9183,7 +9183,7 @@
    "id": 50511,
    "nom": "MIQUEU Stéphane",
    "cp": "65140",
-   "ville": "Bazillac",
+   "ville": "LAFITOLE",
    "decision": "a_verifier",
    "motif": "etablissement_ferme",
    "naf": "01.11Z"
@@ -9524,8 +9524,8 @@
   {
    "id": 11366,
    "nom": "EPLEFPA Les Sillons de Haute-Alsace Ferme JUDENMATT",
-   "cp": "68920",
-   "ville": "WINTZENHEIM",
+   "cp": "68250",
+   "ville": "ROUFFACH",
    "decision": "a_verifier",
    "motif": "etablissement_public",
    "naf": "85.32Z"
@@ -10704,7 +10704,7 @@
    "id": 52360,
    "nom": "LE CAFE DU BOULEVARD",
    "cp": "79500",
-   "ville": "SAINT LEGER DE LA MARTINÈRE",
+   "ville": "Melle",
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "56.30Z"
@@ -10902,7 +10902,7 @@
    "id": 86628,
    "nom": "PASTRE DORIAN",
    "cp": "81360",
-   "ville": "MONTREDON LABESSONNIE",
+   "ville": "MONTREDON-LABESSONNIE",
    "decision": "exclue",
    "motif": "entreprise_fermee",
    "naf": "01.13Z"
@@ -11054,8 +11054,8 @@
   {
    "id": 18478,
    "nom": "UMANE GROUPE",
-   "cp": "83260",
-   "ville": "La Crau",
+   "cp": "83400",
+   "ville": "HYERES",
    "decision": "a_verifier",
    "motif": "association",
    "naf": "88.10A"
@@ -11315,8 +11315,8 @@
   {
    "id": 49408,
    "nom": "GRAB",
-   "cp": "84911",
-   "ville": "AVIGNON Cedex 9",
+   "cp": "84140",
+   "ville": "MONTFAVET",
    "decision": "a_verifier",
    "motif": "association",
    "naf": "94.99Z"
@@ -11325,7 +11325,7 @@
    "id": 50027,
    "nom": "LA BOURGUETTE ESAT LE GRAND REAL",
    "cp": "84120",
-   "ville": "La Bastidonne",
+   "ville": "LA BASTIDONNE",
    "decision": "a_verifier",
    "motif": "association",
    "naf": "87.10B"
@@ -11622,7 +11622,7 @@
    "id": 90004,
    "nom": "LYCEE AGRICOLE LUCON-PETRE",
    "cp": "85400",
-   "ville": "SAINTE GEMME LA PLAINE",
+   "ville": "SAINTE-GEMME-LA-PLAINE",
    "decision": "a_verifier",
    "motif": "etablissement_public",
    "naf": "85.32Z"
@@ -12107,8 +12107,8 @@
   {
    "id": 74608,
    "nom": "ETUDES ET CHANTIERS ILE DE FRANCE",
-   "cp": "91000",
-   "ville": "Evry",
+   "cp": "91350",
+   "ville": "Grigny",
    "decision": "a_verifier",
    "motif": "association",
    "naf": "88.99B"
