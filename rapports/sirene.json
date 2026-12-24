@@ -1,9 +1,9 @@
 {
- "date": "2026-12-23",
- "verifiees": 30218,
- "sansSiret": 409,
+ "date": "2026-12-24",
+ "verifiees": 30220,
+ "sansSiret": 411,
  "exclues": {
-  "entreprise_fermee": 134,
+  "entreprise_fermee": 132,
   "collectivite_ou_etat": 4,
   "holding_ou_finance": 2
  },
@@ -12,7 +12,7 @@
   "commerce_ou_transformation": 432,
   "activite_principale_non_agricole": 233,
   "etablissement_public": 95,
-  "etablissement_ferme": 106,
+  "etablissement_ferme": 105,
   "maintenue_holding_ou_finance": 4,
   "maintenue_collectivite_ou_etat": 4
  },
@@ -1024,15 +1024,6 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "10.39B"
-  },
-  {
-   "id": 115573,
-   "nom": "DEROO VIVANT",
-   "cp": "09200",
-   "ville": "SAINT-GIRONS",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.47Z"
   },
   {
    "id": 118925,
@@ -7767,15 +7758,6 @@
    "naf": "01.13Z"
   },
   {
-   "id": 156698,
-   "nom": "LABARDE Eugénie - MURMURE DE PLANTES",
-   "cp": "53340",
-   "ville": "Préaux",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.28Z"
-  },
-  {
    "id": 158582,
    "nom": "GAEC LE ROYER",
    "cp": "53110",
@@ -11428,15 +11410,6 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "10.39A"
-  },
-  {
-   "id": 140326,
-   "nom": "MONSIEUR CLEMENT MAILLET",
-   "cp": "84220",
-   "ville": "ROUSSILLON",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "81.30Z"
   },
   {
    "id": 141937,
