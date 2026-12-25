@@ -1,5 +1,5 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "verifiees": 30220,
  "sansSiret": 411,
  "exclues": {
@@ -9,7 +9,7 @@
  },
  "signalees": {
   "association": 347,
-  "commerce_ou_transformation": 432,
+  "commerce_ou_transformation": 431,
   "activite_principale_non_agricole": 233,
   "etablissement_public": 95,
   "etablissement_ferme": 105,
@@ -736,15 +736,6 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "46.34Z"
-  },
-  {
-   "id": 121055,
-   "nom": "AUTISSIER Céline",
-   "cp": "07270",
-   "ville": "LE CRESTET",
-   "decision": "a_verifier",
-   "motif": "commerce_ou_transformation",
-   "naf": "10.89Z"
   },
   {
    "id": 129160,
