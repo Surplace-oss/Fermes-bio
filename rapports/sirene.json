@@ -1,7 +1,7 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "verifiees": 30221,
- "sansSiret": 410,
+ "sansSiret": 409,
  "exclues": {
   "entreprise_fermee": 132,
   "collectivite_ou_etat": 4,
