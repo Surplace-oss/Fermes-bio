@@ -1,18 +1,18 @@
 {
- "date": "2026-12-28",
- "verifiees": 30225,
- "sansSiret": 408,
+ "date": "2026-12-29",
+ "verifiees": 30218,
+ "sansSiret": 409,
  "exclues": {
-  "entreprise_fermee": 132,
+  "entreprise_fermee": 131,
   "collectivite_ou_etat": 4,
   "holding_ou_finance": 2
  },
  "signalees": {
   "association": 348,
-  "commerce_ou_transformation": 431,
-  "activite_principale_non_agricole": 233,
+  "commerce_ou_transformation": 429,
+  "activite_principale_non_agricole": 232,
   "etablissement_public": 95,
-  "etablissement_ferme": 105,
+  "etablissement_ferme": 104,
   "maintenue_holding_ou_finance": 4,
   "maintenue_collectivite_ou_etat": 4
  },
@@ -547,15 +547,6 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "56.10A"
-  },
-  {
-   "id": 144460,
-   "nom": "VIGNOBLE MARMANDE LASSOLE",
-   "cp": "06000",
-   "ville": "Nice",
-   "decision": "a_verifier",
-   "motif": "activite_principale_non_agricole",
-   "naf": "68.20B"
   },
   {
    "id": 146321,
@@ -1222,15 +1213,6 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "47.25Z"
-  },
-  {
-   "id": 71321,
-   "nom": "CAMILLE PARISEL",
-   "cp": "11130",
-   "ville": "Sigean",
-   "decision": "a_verifier",
-   "motif": "commerce_ou_transformation",
-   "naf": "10.39B"
   },
   {
    "id": 95132,
@@ -6876,15 +6858,6 @@
    "naf": "01.13Z"
   },
   {
-   "id": 56844,
-   "nom": "TREUILLE ERIC",
-   "cp": "46090",
-   "ville": "TRESPOUX RASSIELS",
-   "decision": "a_verifier",
-   "motif": "commerce_ou_transformation",
-   "naf": "11.02B"
-  },
-  {
    "id": 73692,
    "nom": "FRANCE TERROIRS",
    "cp": "46140",
@@ -6910,15 +6883,6 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "47.59B"
-  },
-  {
-   "id": 128772,
-   "nom": "ferreira muriel",
-   "cp": "46200",
-   "ville": "SOUILLAC",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.28Z"
   },
   {
    "id": 131419,
@@ -7405,15 +7369,6 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "47.99A"
-  },
-  {
-   "id": 160227,
-   "nom": "DELANOUE Thierry - LE CHAMP DES POSSIBLES",
-   "cp": "49000",
-   "ville": "ANGERS",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.13Z"
   },
   {
    "id": 162218,
