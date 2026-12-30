@@ -1,9 +1,9 @@
 {
- "date": "2026-12-29",
- "verifiees": 30218,
- "sansSiret": 409,
+ "date": "2026-12-30",
+ "verifiees": 30231,
+ "sansSiret": 412,
  "exclues": {
-  "entreprise_fermee": 131,
+  "entreprise_fermee": 130,
   "collectivite_ou_etat": 4,
   "holding_ou_finance": 2
  },
@@ -628,6 +628,15 @@
    "decision": "a_verifier",
    "motif": "etablissement_ferme",
    "naf": "01.30Z"
+  },
+  {
+   "id": 167196,
+   "nom": "MONSIEUR LUCIEN ALFSEN-PEQUIGNAT",
+   "cp": "06540",
+   "ville": "BREIL-SUR-ROYA",
+   "decision": "a_verifier",
+   "motif": "commerce_ou_transformation",
+   "naf": "10.71C"
   },
   {
    "id": 2605,
@@ -2610,15 +2619,6 @@
    "naf": "46.34Z"
   },
   {
-   "id": 124902,
-   "nom": "GAEC MARAICHAGE MALAIN",
-   "cp": "21410",
-   "ville": "MALAIN",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.13Z"
-  },
-  {
    "id": 129698,
    "nom": "DOMAINE BENJAMIN ROBLOT ROBLOT Benjamin",
    "cp": "21220",
@@ -4471,15 +4471,6 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "46.19B"
-  },
-  {
-   "id": 110952,
-   "nom": "SAS ANAFABRI",
-   "cp": "30140",
-   "ville": "TORNAC",
-   "decision": "a_verifier",
-   "motif": "commerce_ou_transformation",
-   "naf": "47.81Z"
   },
   {
    "id": 119994,
