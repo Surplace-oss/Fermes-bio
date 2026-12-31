@@ -1,18 +1,18 @@
 {
- "date": "2026-12-30",
- "verifiees": 30231,
- "sansSiret": 412,
+ "date": "2026-12-31",
+ "verifiees": 30178,
+ "sansSiret": 409,
  "exclues": {
-  "entreprise_fermee": 130,
+  "entreprise_fermee": 124,
   "collectivite_ou_etat": 4,
   "holding_ou_finance": 2
  },
  "signalees": {
-  "association": 348,
+  "association": 346,
   "commerce_ou_transformation": 429,
   "activite_principale_non_agricole": 232,
   "etablissement_public": 95,
-  "etablissement_ferme": 104,
+  "etablissement_ferme": 99,
   "maintenue_holding_ou_finance": 4,
   "maintenue_collectivite_ou_etat": 4
  },
@@ -297,13 +297,13 @@
    "naf": "01.11Z"
   },
   {
-   "id": 147451,
-   "nom": "MILEFOLIA",
-   "cp": "04000",
-   "ville": "ENTRAGES",
+   "id": 160679,
+   "nom": "MEYNET Guerin - CAMPAGNE TATERRE",
+   "cp": "04300",
+   "ville": "SIGONCE",
    "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.28Z"
+   "motif": "commerce_ou_transformation",
+   "naf": "10.41A"
   },
   {
    "id": 17126,
@@ -322,15 +322,6 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "47.81Z"
-  },
-  {
-   "id": 45477,
-   "nom": "PINET REGINE",
-   "cp": "05140",
-   "ville": "LA BEAUME",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.11Z"
   },
   {
    "id": 48243,
@@ -736,6 +727,15 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "46.34Z"
+  },
+  {
+   "id": 121055,
+   "nom": "AUTISSIER Céline",
+   "cp": "07270",
+   "ville": "LE CRESTET",
+   "decision": "a_verifier",
+   "motif": "commerce_ou_transformation",
+   "naf": "10.89Z"
   },
   {
    "id": 129160,
@@ -3654,24 +3654,6 @@
    "naf": "10.39B"
   },
   {
-   "id": 118107,
-   "nom": "EMMANUELLE VALERO",
-   "cp": "26740",
-   "ville": "MARSANNE",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "68.20A"
-  },
-  {
-   "id": 131983,
-   "nom": "Rieu Sylvie",
-   "cp": "26510",
-   "ville": "Saint-May",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.28Z"
-  },
-  {
    "id": 134988,
    "nom": "Domaine la Ravère",
    "cp": "26240",
@@ -4417,15 +4399,6 @@
    "decision": "a_verifier",
    "motif": "activite_principale_non_agricole",
    "naf": "68.20B"
-  },
-  {
-   "id": 67786,
-   "nom": "FREALDO ERINO",
-   "cp": "30630",
-   "ville": "MONCLUS",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.19Z"
   },
   {
    "id": 68968,
@@ -5517,15 +5490,6 @@
    "naf": "68.20B"
   },
   {
-   "id": 20676,
-   "nom": "EARL BOUVIER",
-   "cp": "35550",
-   "ville": "Saint-Ganton",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.42Z"
-  },
-  {
    "id": 24403,
    "nom": "LECHABLE FRANCIS",
    "cp": "35420",
@@ -5929,15 +5893,6 @@
    "decision": "exclue",
    "motif": "entreprise_fermee",
    "naf": "01.28Z"
-  },
-  {
-   "id": 132417,
-   "nom": "JUICY SQUAD",
-   "cp": "38550",
-   "ville": "CLONAS-SUR-VAREZE",
-   "decision": "a_verifier",
-   "motif": "commerce_ou_transformation",
-   "naf": "46.34Z"
   },
   {
    "id": 145149,
@@ -7020,15 +6975,6 @@
    "naf": "71.12B"
   },
   {
-   "id": 136588,
-   "nom": "RICHAUD Eva",
-   "cp": "47260",
-   "ville": "FONGRAVE",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.13Z"
-  },
-  {
    "id": 3289,
    "nom": "LA FERME DU MOUTON NOIR",
    "cp": "48110",
@@ -7423,15 +7369,6 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "10.39B"
-  },
-  {
-   "id": 38794,
-   "nom": "GAEC SAILLARD",
-   "cp": "50510",
-   "ville": "HUDIMESNIL",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "01.41Z"
   },
   {
    "id": 50067,
@@ -7992,15 +7929,6 @@
    "naf": "47.81Z"
   },
   {
-   "id": 107780,
-   "nom": "DEMAIS JEAN-MARIE",
-   "cp": "56330",
-   "ville": "PLUVIGNER",
-   "decision": "a_verifier",
-   "motif": "commerce_ou_transformation",
-   "naf": "10.39B"
-  },
-  {
    "id": 116935,
    "nom": "LYCEE ISSAT",
    "cp": "56350",
@@ -8224,15 +8152,6 @@
    "decision": "a_verifier",
    "motif": "association",
    "naf": "88.99B"
-  },
-  {
-   "id": 47236,
-   "nom": "LES SERRES DES PRES",
-   "cp": "59279",
-   "ville": "MARDYCK",
-   "decision": "a_verifier",
-   "motif": "association",
-   "naf": "01.13Z"
   },
   {
    "id": 47237,
@@ -10017,15 +9936,6 @@
    "naf": "10.73Z"
   },
   {
-   "id": 32187,
-   "nom": "JESUS ODILE",
-   "cp": "73460",
-   "ville": "BONVILLARD",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.11Z"
-  },
-  {
    "id": 34181,
    "nom": "LES TRIANDINES",
    "cp": "73290",
@@ -10096,15 +10006,6 @@
    "decision": "a_verifier",
    "motif": "activite_principale_non_agricole",
    "naf": "68.20B"
-  },
-  {
-   "id": 141941,
-   "nom": "MADAME MARION BAUDU",
-   "cp": "73660",
-   "ville": "LA CHAPELLE",
-   "decision": "a_verifier",
-   "motif": "etablissement_ferme",
-   "naf": "85.59A"
   },
   {
    "id": 159785,
@@ -11799,15 +11700,6 @@
    "naf": "01.13Z"
   },
   {
-   "id": 18221,
-   "nom": "ASSOCIATION L'ESCALE",
-   "cp": "88800",
-   "ville": "VITTEL",
-   "decision": "a_verifier",
-   "motif": "association",
-   "naf": "01.28Z"
-  },
-  {
    "id": 33713,
    "nom": "ANTOINE Thomas",
    "cp": "88160",
@@ -11914,15 +11806,6 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "11.02B"
-  },
-  {
-   "id": 43393,
-   "nom": "PREVOT ETIENNE",
-   "cp": "89420",
-   "ville": "Sainte-Magnance",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.11Z"
   },
   {
    "id": 53006,
