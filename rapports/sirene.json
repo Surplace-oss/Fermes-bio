@@ -1,14 +1,14 @@
 {
- "date": "2026-12-31",
- "verifiees": 30178,
- "sansSiret": 409,
+ "date": "2027-01-01",
+ "verifiees": 30201,
+ "sansSiret": 419,
  "exclues": {
-  "entreprise_fermee": 124,
+  "entreprise_fermee": 123,
   "collectivite_ou_etat": 4,
   "holding_ou_finance": 2
  },
  "signalees": {
-  "association": 346,
+  "association": 345,
   "commerce_ou_transformation": 429,
   "activite_principale_non_agricole": 232,
   "etablissement_public": 95,
@@ -3186,15 +3186,6 @@
    "naf": "11.05Z"
   },
   {
-   "id": 94928,
-   "nom": "LE JARDIN DE LA SALAMANDRE",
-   "cp": "24490",
-   "ville": "LA ROCHE CHALAIS",
-   "decision": "a_verifier",
-   "motif": "association",
-   "naf": "94.99Z"
-  },
-  {
    "id": 96723,
    "nom": "CAMMAERT Alain",
    "cp": "24270",
@@ -5281,15 +5272,6 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "47.89Z"
-  },
-  {
-   "id": 13091,
-   "nom": "LE CHAMP DES CIGALES",
-   "cp": "34530",
-   "ville": "MONTAGNAC",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "01.50Z"
   },
   {
    "id": 16943,
