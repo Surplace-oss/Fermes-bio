@@ -1,9 +1,9 @@
 {
- "date": "2027-01-01",
- "verifiees": 30201,
+ "date": "2027-01-02",
+ "verifiees": 30202,
  "sansSiret": 419,
  "exclues": {
-  "entreprise_fermee": 123,
+  "entreprise_fermee": 122,
   "collectivite_ou_etat": 4,
   "holding_ou_finance": 2
  },
@@ -8773,15 +8773,6 @@
    "decision": "a_verifier",
    "motif": "commerce_ou_transformation",
    "naf": "46.19B"
-  },
-  {
-   "id": 149527,
-   "nom": "Api Paulo",
-   "cp": "63890",
-   "ville": "SAINT AMANT ROCHE SAVINE",
-   "decision": "exclue",
-   "motif": "entreprise_fermee",
-   "naf": "81.21Z"
   },
   {
    "id": 157412,
